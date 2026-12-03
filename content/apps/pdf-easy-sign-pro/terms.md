@@ -1,35 +1,33 @@
-## Using the app
+## Using Easy Sign
 
-PDF: Easy sign pro is provided by Singularity Shift. You may use it for personal or business documents you are authorised to access and sign. Your documents and signing marks remain yours. Contact: [singularityshiftai@gmail.com](mailto:singularityshiftai@gmail.com).
+Singularity Shift Ltd provides PDF: Easy sign pro for signing and filling PDFs on Android. You can use it for personal or business documents you are authorised to access and sign. You keep your rights in your documents and signing marks. Only use another person’s signature or stamp with their authority.
 
-## Signing and review
+## Signing and reviewing a document
 
-The app places visible electronic signing marks and fills supported PDF fields. It does not verify identity, apply a certificate-backed digital signature, provide legal advice or guarantee recipient acceptance. Check any required signing method with the recipient. Do not use another person’s signature or stamp without authority. Review your details, placement and saved output. The review workflow does not determine that every required field is complete.
+Easy Sign adds visible electronic signatures, initials, stamps and other marks, and fills supported PDF fields. You choose the signer, page and position. Review each addition and the exported PDF before you send it. The app does not verify anyone’s identity, issue a certificate-backed digital signature or certify that every required field is complete. If a document requires a particular signing method, check with the recipient before using the app.
 
-## Compatibility and keeping copies
+Some files, protections and form types limit editing. A PDF with an existing digital signature may be read-only in Easy Sign. Keep important originals and finished copies. After a cancelled or interrupted export, check the destination and remove any incomplete output before retrying.
 
-Some PDF types and features are unsupported. Keep copies of important originals and finished documents. If a file fails, retain the original and contact support with a description of the issue before sharing confidential content.
+## Free signing and Pro access
 
-## Free and Pro
+Basic signing, filling supported fields, applying a company stamp, saving and sharing are free. Pro includes extra named signing marks, business kits, reusable profiles and layouts, and tools for initialling selected pages. Pro is ad-free. If you have a complimentary Easy Sign access code, redeem it under Pro tools. It works offline without payment or an account. You can remove code access in Pro shortcuts. Doing so does not cancel a separate Play purchase.
 
-Basic signing, filling, stamps, navigation, pen styles, saving and sharing are free. Pro offers the same extra repeat-work features without ads through either a one-time lifetime purchase or an optional monthly subscription. Google Play shows the local price before payment. Monthly Pro renews automatically until cancelled in Google Play. Cancellation stops future renewal and access continues through the paid entitlement. A lifetime purchase does not automatically cancel a separate monthly subscription; manage that subscription in Google Play to stop further charges. Saved data and edits already applied to documents are retained when Pro access ends. Restore purchases using the purchasing Google Play account. Google Play’s purchasing rules and applicable consumer rights govern payments and refunds. Contact us if paid features are missing or do not work as described.
+Where Google Play offers purchases, Pro may be available as a one-time lifetime purchase or a monthly subscription. Google Play shows the available product, local price and billing terms before you confirm. Monthly subscriptions renew automatically until cancelled. Manage or cancel a subscription in Google Play. Access continues while Play reports an active paid entitlement. Buying lifetime access does not cancel an existing monthly subscription. Use the purchasing Play account to restore access. A fresh Play check can be required for subscription access after time offline or a device restart.
 
-## Optional ad rewards
+When Pro access ends, existing saved data and changes already made to documents are retained. Applying Pro tools again requires an eligible entitlement. For refunds, use Google Play’s refund process or contact us about a problem. Your applicable statutory rights remain available.
 
-You may choose to watch an ad to earn bulk-initials access for the current source document on this device. The app grants access when the ad service confirms the reward, and retains it for reopening, drafts, recovery and save retries. This is not paid Pro access. Availability depends on the ad service and connection; manual signing and clean export remain available if you decline or an ad fails. Earned records can be deleted in Privacy or by removing app data. They are not transferred to another device. Exported PDFs and already placed edits remain available.
+## Rewarded ads
+
+Where available, you can choose to watch an ad for bulk initials on the current source PDF. Easy Sign grants the reward when the ad service confirms it. If the unlock is saved locally, you can reuse it on that device for the same source, including when reopening a draft or retrying a save. You can delete earned unlocks in Privacy. Initials already placed remain. If you decline the ad or it is unavailable, you can still sign manually, save and share.
 
 ## Privacy and other services
 
-The [privacy policy](../privacy/) explains local processing and saved data. Storage providers, recipient apps, keyboards, Android services, Google Play and optional advertising/consent services are separate services with their own terms and settings.
+The Easy Sign privacy policy explains document processing, local storage, Google services and support email. You choose the provider or recipient when saving and sharing. Those services, Android, your email app and Google Play have their own terms and settings.
 
-## App and open-source rights
+## Software rights and consumer rights
 
-Use authorised distribution channels to install the app. Singularity Shift retains rights in the app’s own code and branding. Third-party components retain their respective licences, available through Open-source licences in the app. These terms do not override rights granted by those licences or mandatory law.
+Singularity Shift Ltd retains its rights in the app and branding. Third-party software is provided under its own licences, available under Open-source licences in the app. These terms preserve the rights those licences grant and your mandatory rights and remedies under applicable consumer law.
 
-## Updates and consumer rights
+## Changes and contact
 
-Updates may improve the app, fix defects or meet platform requirements. Material changes to these terms will have an updated effective date and appropriate notice. Nothing here removes rights or remedies that cannot lawfully be excluded, including applicable consumer rights. There is no blanket no-refund rule or waiver of those rights.
-
-## Contact
-
-For app, Pro, privacy or terms questions, email [singularityshiftai@gmail.com](mailto:singularityshiftai@gmail.com). Include the app version and a description; avoid sending sensitive documents unless needed and requested.
+These terms take effect on 3 December 2026. We will date material changes and give appropriate notice. Email [singularityshiftai@gmail.com](mailto:singularityshiftai@gmail.com) for help, including if paid features are missing. Give the app version and a description of the issue. Please do not send document attachments. We promptly delete messages containing documents and ask for a description instead.
