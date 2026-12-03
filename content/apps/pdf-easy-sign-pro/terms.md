@@ -16,7 +16,9 @@ Where Google Play offers purchases, Pro may be available as a one-time lifetime 
 
 When Pro access ends, existing saved data and changes already made to documents are retained. Applying Pro tools again requires an eligible entitlement. For refunds, use Google Play’s refund process or contact us about a problem. Your applicable statutory rights remain available.
 
-## Rewarded ads
+## Ads in the free version
+
+You may see a banner on Documents and an occasional full-screen ad after you save and choose Finish. The app waits until the document closes before showing the finish-screen ad. Saving and sharing do not require watching an ad.
 
 Where available, you can choose to watch an ad for bulk initials on the current source PDF. Easy Sign grants the reward when the ad service confirms it. If the unlock is saved locally, you can reuse it on that device for the same source, including when reopening a draft or retrying a save. You can delete earned unlocks in Privacy. Initials already placed remain. If you decline the ad or it is unavailable, you can still sign manually, save and share.
 

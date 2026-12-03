@@ -28,11 +28,13 @@ A complimentary access code is checked on the device. The app saves a derived re
 
 Where purchases are available, Google Play processes payment and restoration. Easy Sign uses the product, purchase token, purchase state and signed purchase record to verify and acknowledge an entitlement. It stores verified records and ownership-check times in private app preferences, separately from the signing vault. Google Play handles payment details. Easy Sign does not receive your card details or pass PDF contents to billing. Restoring a purchase can recreate the local entitlement record.
 
-## Optional rewarded advertising
+## Advertising in the free version
 
-In release 0.1.5 (build 6) you can choose a rewarded ad to unlock bulk initials for the current document. This release has no banner or finish-screen ad placements. Manual signing, saving and sharing work without watching an ad. Pro is ad-free.
+In version 0.1.6 (build 7), the free app can show a banner on the Documents screen. After a verified save, it may load a full-screen ad and show it when you choose Finish and the document has closed. You can also choose to watch a rewarded ad to unlock bulk initials for the current document. Manual signing, saving and sharing work without watching a rewarded ad. Pro is ad-free.
 
-When you request a rewarded ad or open Ad privacy choices, Google’s consent service may contact Google to check which choices apply in your region. Where required, it presents those choices before the app requests an ad. You can revisit available choices under Privacy. The ad request does not include your PDF, its name or fingerprint, its text, or your signing marks.
+When the free app opens the Documents screen, you request a rewarded ad, or you open Ad privacy choices, Google’s consent service may contact Google to check which choices apply in your region. Where required, it presents those choices before the app requests an ad. You can revisit available choices under Privacy. The ad request does not include your PDF, its name or fingerprint, its text, or your signing marks.
+
+To limit full-screen ads, Easy Sign counts verified saves up to two and records the time it last tried to show a finish-screen ad. It waits for two verified saves before the first attempt and allows at most one attempt in any 24-hour period. These settings stay in the app’s private storage until you clear app storage. They contain no document or signer details.
 
 When Google Mobile Ads is used, Google describes collecting and sharing IP addresses (which can indicate approximate location), app interactions, diagnostics such as crashes and performance, and device or account identifiers for advertising, measurement and fraud prevention. This build removes Android advertising ID permission. Other identifiers such as the app set ID can still be used. For Google’s handling of ad and service data, see [https://developers.google.com/admob/android/privacy/play-data-disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure) and [https://policies.google.com/privacy](https://policies.google.com/privacy).
 
