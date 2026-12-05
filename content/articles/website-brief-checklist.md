@@ -13,9 +13,19 @@ order: "13"
 
 # A Website Brief Checklist for Cheltenham Small Businesses
 
-A website brief is a shared description of what you want to achieve. It does not need to be a technical specification or a lengthy presentation. A clear page of notes is often more useful than a detailed document that leaves the main customer journey unexplained.
+One paragraph can be enough to start a website brief. Tell the developer who needs the site, what they should be able to do and what you already have. Leave any undecided details open for the conversation.
 
-If you are approaching a website developer in Cheltenham, use this checklist to prepare the information you already know and identify the questions you want help answering. An honest "not sure yet" is a useful part of a brief.
+## An illustrative one-page brief
+
+Copy this outline and fill in the details you know.
+
+> We help [customers] with [work] in [area]. On the site, they should be able to [main action]. We already have [copy, photographs or tools]. We need help with [missing pieces]. [Person] can approve the work. We need [first version] by [date, if fixed].
+
+For example, a fictional repair business might write the following.
+
+> We repair household items in Cheltenham and the nearby areas we serve. Customers need to know which repairs we take on before they call. The site should show three repair categories and genuine examples, then let someone send the item type and fault. We have a logo and photographs. The owner will approve the copy. Online payment can wait.
+
+Use the rest of the checklist to expand any part of the outline that needs a decision.
 
 ## Describe the business and the people you want to reach
 
@@ -65,6 +75,8 @@ A new website needs approved material. Identify what exists, where it is stored 
 
 Flag material that needs writing or replacing. A copywriting assumption discovered near launch can affect the whole schedule.
 
+If you need new photographs, the [website photography brief](../website-photography-art-direction/) helps you plan the shots and crops for a phone and a larger screen.
+
 ## Describe features as tasks
 
 Instead of asking for "a portal", describe what someone should be able to do. For example: "A customer should upload a document, receive confirmation and see whether we have reviewed it."
@@ -80,14 +92,6 @@ Include a rough budget range if you have one and explain any fixed deadline. A d
 Name the person who will approve content and design. If several people need to review work, explain how you will combine their feedback.
 
 State whether you want to edit the site yourself and how often. Include any existing domain, hosting or platform accounts, but share access through an agreed secure process later.
-
-## An illustrative one-page brief
-
-Imagine a local repair business preparing its first professional site. This is a hypothetical planning example.
-
-"Our customers are householders in Cheltenham and the nearby areas we already serve. They need to know which repairs we accept before calling. The first site should explain three service categories, show genuine examples and collect the item type and problem in an enquiry. We have a logo and photographs but need help organising the text. One owner will approve the work. Online payment can wait."
-
-That paragraph makes several decisions visible without prescribing the technology. The next conversation can resolve missing details instead of starting from a blank page.
 
 ## Use the brief as a working document
 

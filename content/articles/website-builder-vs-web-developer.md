@@ -13,11 +13,27 @@ order: "12"
 
 # Website Builder or Web Developer: Which Suits Your Business?
 
-"Website builder" can mean a tool you use yourself or a person you hire to make a site. If you are searching for a website builder in Cheltenham, it is worth separating those two options before comparing prices.
+If you are deciding whether to use a website builder yourself or hire a developer, try making one service page first. You will see how the tool handles your material and how much of your own time the work takes.
 
-A do-it-yourself platform can suit a straightforward site when you have time to prepare the content and learn the tools. A developer can help when the structure, presentation or behaviour needs more thought, or when you want someone to take responsibility for delivering the agreed work.
+You can also hire a developer to build on a managed platform and keep routine edits in your own hands. The trial gives you something concrete to show them.
 
-The right route depends on the job and the time you can give it.
+## A practical two-hour trial
+
+Set aside up to two hours for this exercise. Stop once you can tell which tasks you would handle yourself and where you would want help.
+
+Choose one representative service and create a draft page in the tool you are considering. Include the problem it solves, who it is for, a real image and an obvious enquiry route.
+
+Then ask someone unfamiliar with your business to find the service and explain what happens next. Record where you needed a workaround and which tasks felt manageable.
+
+After the trial, answer:
+
+- Can I create the pages the business needs without hiding important information?
+- Can I use the editor confidently enough to keep the site current?
+- Does the result work well on my own phone?
+- Have I understood the ongoing costs and ownership arrangements?
+- Is further learning a good use of my time?
+
+A partial draft is useful evidence. You do not need to finish a whole site before deciding whether to get help.
 
 ## Start with the work that both routes require
 
@@ -52,24 +68,6 @@ For the do-it-yourself route, include subscription costs, optional services and 
 Time estimates are personal. If you can spend a few regular sessions learning and editing, the DIY route may be comfortable. If every unfinished website task delays your core work, a lower initial bill may not be the most useful comparison.
 
 Our [website cost guide](../website-cost-cheltenham/) breaks the work into categories so you can compare both routes without assuming that page count tells the whole story.
-
-## A practical two-hour trial
-
-This is an illustrative exercise, not a promise that a website can be completed in two hours.
-
-Choose one representative service and create a draft page in the tool you are considering. Include the problem it solves, who it is for, a real image and an obvious enquiry route.
-
-Then ask someone unfamiliar with your business to find the service and explain what happens next. Record where you needed a workaround and which tasks felt manageable.
-
-After the trial, answer:
-
-- Can I create the pages the business needs without hiding important information?
-- Can I use the editor confidently enough to keep the site current?
-- Does the result work well on my own phone?
-- Have I understood the ongoing costs and ownership arrangements?
-- Is further learning a good use of my time?
-
-A partial draft is useful evidence. You do not need to finish a whole site before deciding whether to get help.
 
 ## Think about future changes and leaving
 

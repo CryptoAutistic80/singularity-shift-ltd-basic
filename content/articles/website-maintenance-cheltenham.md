@@ -13,17 +13,19 @@ order: "20"
 
 # Website Maintenance in Cheltenham: What Should Be Looked After?
 
-A website can look unchanged for months while its contact form stops delivering, a renewal reminder goes to an old employee, or a booking link points to a discontinued service. Maintenance means checking the parts customers depend on, as well as keeping the underlying software in good order.
-
-If you run a business in Cheltenham and need someone to look after an existing site, the useful starting point is an inventory. What is running, who controls it, and what would interrupt the business if it failed? Those answers help distinguish a small repair from an ongoing support arrangement.
+Start a maintenance review by listing the services your website depends on. Include the domain, hosting, site platform and anything that handles enquiries, payments or bookings. That list gives you someone to contact when a renewal is due, a form stops delivering or a backup needs restoring.
 
 ## First, establish who owns the essentials
 
-Before giving a new developer access, collect the names of your domain registrar, hosting provider, website platform, form service and any connected booking or payment tools. Record the account owner and renewal date for each. Keep passwords in an appropriate password manager; do not put them in an ordinary project brief.
+Copy these fields for each service and fill in the details with the person who manages it.
 
-The business should know how to recover its accounts if a supplier or employee becomes unavailable. A working website is difficult to maintain when nobody knows where it lives.
+- Service name and what it does on the website.
+- Account owner, billing contact and recovery contact.
+- Renewal date and the inbox that receives reminders.
+- What the backup or export contains and where to find it.
+- Who can restore it and when a restore was last tested.
 
-Ask for named user access where the platform supports it, rather than sharing one master login. When the work ends, decide which access should remain for support and which can be removed.
+Record account names in the list. Keep passwords in your password manager and grant named access where the service supports it. Agree which access the developer needs for the work and when to remove it.
 
 ## Agree what maintenance actually includes
 

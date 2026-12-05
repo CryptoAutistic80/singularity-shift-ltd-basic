@@ -13,9 +13,9 @@ order: "23"
 
 # Is Your Website Easy to Use on a Phone? A Cheltenham Business Guide
 
-A website fitting inside a phone screen is only the beginning. People still need to read it, open the menu, compare services and finish whatever they came to do. A booking button hidden beneath a banner or a form that loses its contents can make a visually attractive page frustrating.
+Open a service or project page directly on your phone, as a customer might from a search result. Find the details you need and try to contact the business. If there is a form, leave one required field empty, correct it and check that the rest of your message is still there.
 
-For a Cheltenham business, a useful mobile review follows real customer tasks. You do not need a device laboratory to spot important problems, although a developer should verify fixes across an agreed range of browsers and screen sizes.
+Write down where you hesitated or what stopped you finishing. That single journey gives you a useful starting point for a mobile review.
 
 ## Start with three ordinary visits
 
@@ -25,7 +25,7 @@ Try these tasks without relying on what you already know:
 
 - Find out whether the business provides the service you need.
 - Find a relevant example or useful detail about that service.
-- Contact the business or start a booking.
+- Reach the contact or booking route, then correct an entry as a customer might.
 
 Note where you hesitate, mis-tap or need to zoom. Ask someone unfamiliar with the site to try the same tasks if possible. Explain the goal, then let them attempt it without coaching; otherwise your instructions can conceal the confusing parts.
 
@@ -67,4 +67,4 @@ A report that says "mobile is broken" leaves too much to interpretation. Include
 
 Prioritise blocked actions, hidden information and unreadable content before decorative inconsistencies. If the layout behaves but the page takes too long to respond, use the [slow website troubleshooting guide](../slow-website-fixes/) to investigate that separately.
 
-I build and improve [websites for Cheltenham businesses](../../services/web-design-cheltenham/), with scope based on the work the site needs. [Send James a page that is difficult to use](../../#contact) and describe the customer action you want to make easier. That provides a clear starting point for a focused repair or a wider redesign.
+[Send James the page address, phone model and the action you could not finish](../../#contact).

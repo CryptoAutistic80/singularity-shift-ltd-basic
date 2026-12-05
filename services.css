@@ -54,6 +54,7 @@
   line-height: 1.15;
 }
 .project-feature-copy > p:not(.eyebrow) { color: #55524e; }
+.service-copy .service-more-work { margin-top: 2rem; }
 .work-note { font-size: 14px; line-height: 1.75; }
 .work-note-after { max-width: 850px; margin: 26px 0 0; color: #55524e; }
 .guide-preview {

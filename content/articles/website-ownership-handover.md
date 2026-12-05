@@ -13,11 +13,19 @@ order: "17"
 
 # Website Ownership and Handover: What Your Business Should Receive
 
-A website handover should leave you able to understand and manage the business asset you have commissioned. That does not mean learning to maintain every technical component yourself. It means knowing which accounts, materials and responsibilities belong to the business, and who will handle the rest.
+Before signing off a website, try the handover yourself. You should be able to sign in, find the next renewal, make a routine change and see a customer enquiry arrive. Arrange for the person who will look after the site to do the checks with you.
 
-Whether you are commissioning a website in Cheltenham or reviewing an older arrangement, ask these questions before launch. They are practical questions about access and delivery, not a legal interpretation of ownership rights.
+## A practical handover acceptance exercise
 
-The details depend on your agreement and the tools used. "You own the website" is too broad to settle them by itself.
+Use this list at the handover meeting.
+
+- Sign in with the business’s own authorised account.
+- Find the domain registrar, the renewal date and the inbox that receives the reminder.
+- Change one paragraph in a draft, preview it and find how to undo the change.
+- Send a clearly labelled test enquiry and check the intended recipient receives it.
+- Locate the agreed files or export, the recovery instructions and the support contact.
+
+Mark each check as complete or record who will finish it and by when. Adapt the list for any shop or booking system included in your agreement. The sections below explain how access, usage rights and ongoing responsibility fit together.
 
 ## Distinguish rights, access and responsibility
 
@@ -70,16 +78,6 @@ Include domain registration, hosting, platform subscriptions, email, form servic
 Agree what happens when something stops working. Who diagnoses a failed enquiry form? Who contacts a third-party provider? What support is included, and what is a separately scoped change?
 
 This avoids treating every future request as either automatically free or automatically outside the relationship.
-
-## A practical handover acceptance exercise
-
-Imagine a Cheltenham business has just approved its new website. This is a hypothetical exercise, not a description of an existing client project.
-
-Before calling handover complete, the owner signs in using their own authorised access, finds the renewal information, changes a draft paragraph and sends a test enquiry. They locate the agreed files and know who to contact if the site becomes unavailable.
-
-The developer confirms the backup or recovery arrangement, the support boundary and any remaining actions. Unfinished items are written down with an owner rather than being hidden behind the word "launched".
-
-Use that exercise as a starting point and adapt it to the actual system. A static site, an online shop and a managed booking site will need different checks.
 
 ## Put the agreement in place early
 

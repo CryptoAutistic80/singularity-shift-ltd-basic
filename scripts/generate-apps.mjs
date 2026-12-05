@@ -62,6 +62,7 @@ function renderDirectory(apps) {
     <h1>App policies</h1>
     <ul class="policy-directory">${items}
     </ul>
+    <p><a href="../#products">Explore the studio’s apps and games</a></p>
   </main>`,
   });
 }

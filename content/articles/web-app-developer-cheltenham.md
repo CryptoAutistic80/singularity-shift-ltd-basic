@@ -13,9 +13,9 @@ order: "27"
 
 # Hiring a Web App Developer in Cheltenham: Scope the First Useful Version
 
-A web application lets people do work through a browser: manage bookings, review documents, update records or follow a shared process. The interface is only one part. The application also needs rules about information, access, changes and failure.
+If you need customers to submit work, see an approval or update a shared record, describe one complete task before commissioning a web app. Include who starts it, who acts next and how they know it is finished.
 
-If you are looking for a web app developer in Cheltenham, bring a description of the work you want to improve before choosing a technology. A small, well-defined workflow gives a developer more to work with than a long list of screens.
+If you are still deciding whether visitors need to do work online or just find information, the [website and web app decision guide](../web-development-cheltenham/) will help. Once the task is clear, you can judge whether an existing tool covers it or a developer needs to build something.
 
 ## Describe the process as it happens today
 
@@ -74,4 +74,4 @@ Discuss hosting, monitoring, account ownership, data exports and maintenance alo
 
 A useful first conversation includes the current workflow, the people involved, the largest source of friction and a clear picture of a successful first release. Unanswered questions are normal; they should become visible before a large commitment.
 
-I provide [custom software development in Cheltenham](../../services/custom-software-cheltenham/), working directly with you to shape and build practical tools. [Tell James which process needs improving](../../#contact), what you use now and where it breaks down. We can assess whether a focused integration, an existing tool or a bespoke web application is the right next step.
+For help [scoping a web app](../../services/custom-software-cheltenham/), [tell James which process needs improving](../../#contact), what you use today and where it breaks down.

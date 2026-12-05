@@ -28,7 +28,7 @@ Taste descriptions need to suit the audience. Some customers enjoy detailed tast
 
 For a hypothetical Cheltenham roaster serving both home brewers and local cafés, this could mean separate routes for choosing a bag and discussing wholesale supply. The website should make the distinction visible without requiring visitors to understand the business's internal terminology.
 
-## Give browsing and guided choice their own roles
+## Let people browse or ask for a recommendation
 
 DAYBREAK provides both a line-up and a finder. Someone who knows they want decaf can filter the coffees directly. Someone less certain can choose a brewing method and a flavour preference.
 
@@ -68,4 +68,4 @@ Subscriptions, repeat orders and online checkout are further decisions. Scope th
 
 Gather three representative coffees, your current packaging, a few customer questions and the intended route to purchase or enquiry. Note which information changes regularly and who will maintain it.
 
-For [website design and development in Cheltenham](../../services/web-design-cheltenham/), I can shape those materials into a distinctive coffee website with useful discovery. [Describe your range and how you sell it](../../#contact), and we can establish what the first version needs to do.
+[Tell James how you sell your coffee and which choice your customers ask about most](../../#contact). Three representative coffees are enough to start discussing the first version.

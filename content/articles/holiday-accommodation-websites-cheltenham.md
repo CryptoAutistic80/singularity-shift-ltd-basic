@@ -7,7 +7,7 @@ category: "business-types"
 topic: "Accommodation websites"
 label: "Accommodation"
 service: "websites"
-related: "restaurant-cafe-websites-cheltenham,creative-portfolio-websites-cheltenham"
+related: "website-booking-system,mobile-friendly-website"
 order: "35"
 ---
 
@@ -41,7 +41,7 @@ Guests need to understand what they are selecting and what the price covers. Sho
 
 Keep booking terms consistent across the website and the system that takes the reservation. Give people a clear route to find cancellation information, arrival arrangements and answers to common practical questions.
 
-Do not promise instant confirmation if someone must check the request manually. An automatic email acknowledging receipt is different from confirmation that the accommodation has been reserved.
+An automatic acknowledgement tells guests their enquiry has arrived. A booking confirmation tells them the dates are theirs. Use the [booking system guide](../website-booking-system/) to decide when you can make that commitment and who sends the message.
 
 ## Example: a family checking whether the layout works
 
@@ -72,4 +72,4 @@ Before asking a developer for a quote, gather:
 - The policies and charges that must appear during booking.
 - A clear owner for availability, content changes and guest enquiries.
 
-My [Cheltenham website design service](../../services/web-design-cheltenham/) can help turn that information into a clear property and booking journey. [Tell me how you currently receive and confirm reservations](../../#contact), so the website can support that process from the outset.
+[Tell James how guests check availability and how you confirm their dates](../../#contact). Include your current booking provider if you use one.

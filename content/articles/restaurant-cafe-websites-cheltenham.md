@@ -14,9 +14,13 @@ concept: "daybreak"
 
 # Restaurant and Cafe Websites in Cheltenham: Help Guests Plan a Visit
 
-Someone looking at a restaurant or cafe website may be deciding where to go in the next hour. They need to establish whether the menu suits them, whether you are open, where you are and whether they should book. Making those answers easy to find is a good starting point for the design.
+Open your restaurant or café website on a phone and try three things a guest might need before lunch.
 
-For a Cheltenham venue, the website must work for both familiar customers and people planning their first visit. Local knowledge should not be required to understand an entrance, a collection point or the difference between kitchen hours and the time the doors close.
+- Read the current menu and find when it is served.
+- Check when the kitchen closes as well as when the venue closes.
+- Follow the booking link and check whether a table is confirmed, a request is sent or the venue is walk-in only.
+
+A first-time visitor to a Cheltenham venue may also need the right entrance or collection point. Put those details beside the address.
 
 ## Put the menu where people can read it
 

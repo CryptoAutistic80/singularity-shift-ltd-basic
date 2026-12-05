@@ -12,9 +12,19 @@ related: "architect-interior-designer-websites-cheltenham,website-brief-checklis
 order: "10"
 ---
 
-A website photography brief should describe how the images will be used. A beautiful picture may be difficult to crop for a phone, too busy behind a heading or missing the detail that explains your service.
+Before the shoot, list where each photograph will appear on a phone and a larger screen. Take the proposed page heading with you. It can change where the photographer places the subject and how much space they leave around it.
 
-Planning those uses before a shoot gives the photographer and designer a shared set of decisions. For a Cheltenham business, this can be as practical as agreeing which part of a workshop needs to be visible, where a founder portrait will sit or how a finished room should introduce a project.
+## Create a short, purposeful shot list
+
+Start with these three uses and adapt them to the business.
+
+- For a wide desktop header, ask for a landscape view with room for the heading. Mark the detail that must stay visible.
+- For a narrow phone header, request a portrait or closer composition of the same subject. Check it against the actual heading and button.
+- For a project card or detail page, take a recognisable close-up that explains the work at a small size.
+
+For a fictional interior design practice, that might mean an overall room view, the entrance framed vertically and a close detail of a joinery feature. Show the client how the three images will be used before booking the shoot.
+
+Agree who can approve the selection and which people, documents, screens or client details should stay out of the photographs.
 
 ## Give each image a job
 
@@ -23,20 +33,6 @@ Start with a rough page outline and name the role of each important image. The o
 Different roles call for different compositions. A wide atmospheric image can suit an introduction; a closer, more literal view may be useful beside a paragraph explaining a specific service. A founder portrait can make it clear who a prospective customer will speak to.
 
 Ask what a visitor should learn from each photograph. If several images communicate the same thing, consider whether one can make room for a missing piece of information.
-
-## Create a short, purposeful shot list
-
-Choose subjects around the customer's questions. A hypothetical interior design practice, for example, might brief the following images:
-
-- An overall room view showing how the main areas relate to one another.
-- A view towards the entrance that helps explain movement through the space.
-- A close detail of a material junction or a practical joinery feature.
-- A view showing how daylight reaches a key part of the room.
-- A portrait or working scene that introduces the designer's role.
-
-That list supports an explanation of the project. It also gives the shoot a structure beyond collecting attractive angles.
-
-A workshop, shop or professional practice will need different subjects. Discuss access, timing, preparation and who can approve the final selection before arranging the shoot. Decide which people, documents, screens or client details should remain outside the published photographs.
 
 ## Plan the crop before placing the heading
 

@@ -12,11 +12,13 @@ related: "interactive-product-websites,product-configurator-planning,ecommerce-w
 order: "12"
 ---
 
-A product launch website should explain the product, help visitors judge whether it suits them and make the available next step clear. That step depends on what the business is ready to deliver: a conversation, a product announcement, a stockist introduction or a purchase.
+Choose the next step that matches what a visitor can actually do today.
 
-Agree that destination before designing the opening sequence. An impressive demonstration can introduce an object, but someone who wants it still needs to understand its status and what to do next.
+- If you have a **prototype**, show what has been tested and invite feedback or a demonstration enquiry.
+- If you are **talking to retailers**, give buyers the dimensions, available samples and a trade enquiry route.
+- If the product is **ready to buy**, show confirmed options, availability and how to order.
 
-[LUMA / 01](../../concepts/luma/) is a fictional lighting concept that demonstrates an interactive presentation. Visitors can explore an imagined table lamp, change its appearance and keep a combination. It is not a live product offer, ordering system or payment flow.
+The [LUMA / 01 lighting concept](../../concepts/luma/) demonstrates how someone can explore a product before making that decision. The lamp is fictional. Visitors can try its finishes and keep a combination in their browser.
 
 ## Write a launch statement you can stand behind
 
@@ -42,13 +44,9 @@ The [interactive product website guide](../interactive-product-websites/) explor
 
 ## Define what happens to a chosen combination
 
-LUMA lets visitors keep their selected finish, silhouette and displayed brightness in their browser. Where browser storage is available, the combination can be restored on a later visit in that browser. If storage is unavailable, the interface says the selection is kept for the current visit.
+In LUMA, saving a combination keeps the selected finish, silhouette and brightness in the visitor's browser. Nothing is ordered. For a real launch, agree whether the selection should accompany an enquiry, create a shareable reference or identify an item in stock.
 
-Saving does not send anything to a business or create a reservation. That boundary is explicit in the demo.
-
-A live launch needs a deliberate decision about the same moment. Perhaps the selection accompanies an enquiry, becomes a shareable reference or maps to a purchasable product. Decide which details should travel with it and how the recipient will identify the configuration.
-
-If some combinations cannot be manufactured, the page must reflect those rules. Do not show every possible choice merely because the visual model can display it. The [configurator planning guide](../product-configurator-planning/) covers options, valid combinations and the work behind them.
+Check that a buyer can tell what has been saved, where to find it again and what the business has received. The [configurator planning guide](../product-configurator-planning/) covers keeping selections, valid combinations and the rules behind them.
 
 ## Plan the simpler presentation too
 
@@ -70,4 +68,4 @@ After launch, nominate someone to update availability, replace provisional mater
 
 A useful launch brief includes the product's current status, the audience, approved information, representative visual assets and one primary next action. Add any options visitors can genuinely choose, plus who will receive or process the result.
 
-For [website design and development in Cheltenham](../../services/web-design-cheltenham/), I can help turn that brief into a considered product experience. [Tell James what you are launching](../../#contact), which details are ready and what you want visitors to do first.
+For help [designing a launch website](../../services/web-design-cheltenham/), [tell James what you are launching](../../#contact), which details are confirmed and what visitors should be able to do first.

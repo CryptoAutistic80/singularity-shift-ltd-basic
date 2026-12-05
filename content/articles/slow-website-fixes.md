@@ -13,9 +13,9 @@ order: "21"
 
 # Slow Website? A Practical Troubleshooting Guide for Cheltenham Businesses
 
-A slow website does not always need rebuilding. A large photograph, an unnecessary external widget or a slow response from the server can each create a different problem. Buying more hosting or installing another optimisation plugin before diagnosing the delay can leave the original cause untouched.
+Start with the device, the exact page address and the action that felt slow. “On my phone using mobile data, the booking page opens but the first tap on a time does nothing” gives someone a delay they can try to reproduce.
 
-For a Cheltenham business, the useful question is what a potential customer experiences when opening a service page, choosing a product or sending an enquiry. Start with that journey, then use measurements to explain it.
+A large photograph, an external booking tool and a slow server response call for different fixes. Record what happens on that page before deciding whether to change hosting, install a plugin or rebuild it.
 
 ## Describe what feels slow
 

@@ -53,7 +53,9 @@ Test combinations such as a collection-only item alongside something that can be
 
 A bespoke visual design does not mean building card entry and payment processing from scratch. Providers offer established checkout interfaces that can be connected to a website. Stripe Checkout, for example, supports a provider-hosted payment page as well as embedded options. [Stripe Checkout documentation](https://docs.stripe.com/payments/checkout).
 
-Compare available features, ongoing costs and account requirements for the particular business. Decide how staff will recognise a paid order, issue an appropriate refund and reconcile exceptions. The checkout is one part of the operating process.
+Map who handles each part of the sale. For example, a maker might supply the artwork and product descriptions, a platform might take payment and a fulfilment partner might print and dispatch each item. Agree who answers a changed delivery address, who can issue a refund and where staff see the order record.
+
+Compare available features, ongoing costs and account requirements against that arrangement.
 
 If you are selling timed services rather than products, some of the problem may be better addressed through [online booking](../website-booking-system/).
 
@@ -85,4 +87,4 @@ Agree who adds products, updates photographs, manages stock, handles questions a
 
 A useful ecommerce brief contains sample products, stock rules, fulfilment options and the first range you can support. It need not begin with a preferred technology.
 
-For [website development in Cheltenham](../../services/web-design-cheltenham/), I can help assess those requirements and scope a shop around the business. [Describe what you want to sell to James](../../#contact), including how customers currently buy and how you intend to fulfil orders.
+[Tell James what you sell, how orders reach you and who fulfils them](../../#contact). Include one item with an awkward stock, collection or delivery rule.

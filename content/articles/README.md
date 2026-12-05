@@ -6,15 +6,17 @@ Markdown in this directory is the source of truth for the static `/articles/` li
 
 Every guide needs double-quoted front matter: `title`, `description`, `slug`, `audience`, `category`, `topic`, `label`, `service`, `related`, and `order`. The filename must match `slug.md`. The five original guides retain presentation metadata in the generator for compatibility.
 
-- Categories: `design`, `planning`, `improve`, `functionality`, `business-types`, `software`.
-- Service: `websites` or `software`; this selects the relevant service link and enquiry panel.
+- The hub shows the `planning`, `improve`, `functionality`, `business-types`, `software` and `design` categories in that order.
+- Set `service` to `websites` or `software` to show the corresponding link alongside related reading.
 - Related: two or three distinct, existing article slugs separated by commas.
-- Optional `concept`: `collection`, `daybreak`, `field-form` or `luma`. Adds a static screenshot and demo link after the opening paragraphs, concept-specific social imagery and a contextual WhatsApp enquiry.
+- Optional `concept`: `collection`, `daybreak`, `field-form` or `luma`. Adds a static screenshot, a link to the fictional demo and its social preview image.
 - Order: a numeric value in quotes. Categories have a fixed reading order; this controls guides within them.
 - Supported Markdown: paragraphs, H2/H3 headings, flat lists, blockquotes, bold, inline code and links. H1 is supplied by the title. Tables and nested lists are not supported.
 - Internal links from an article use `../other-guide/`, `../../services/web-design-cheltenham/` or `../../#contact`. External HTTP(S) links open separately.
 
 ## Quality and publishing
+
+Answer the reader’s question in the opening paragraphs, before the contents navigation. Include one enquiry link in the body to `../../#contact` with a next step specific to the topic.
 
 Give every guide a distinct client question, concrete decision steps and an example clearly labelled when hypothetical. Keep James's Cheltenham positioning, use real evidence for claims and never invent prices, clients, testimonials or results. Do not create near-duplicate pages for synonyms or neighbourhood names. Platform, search and accessibility claims should link to current primary documentation where relevant. Publication dates are intentionally omitted until an actual publication date is recorded.
 

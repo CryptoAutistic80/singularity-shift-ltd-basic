@@ -14,7 +14,7 @@ concept: "daybreak"
 
 # Independent Shop Websites in Cheltenham: Browse, Check Stock or Buy Online?
 
-An independent shop does not automatically need a full online store. It may first need a good way to show its range, answer availability questions and bring suitable customers through the door. Another shop may be ready to take payment and organise collection or delivery.
+What should someone be able to do from their phone before they reach your shop? They might browse the range, ask about stock, reserve an item for collection or pay for an order. Choose the promise your staff can keep before deciding which features to buy.
 
 The right choice depends on how stock, staffing and customer service work behind the counter. A Cheltenham shop's website should make a promise the business can reliably fulfil, whether that promise is "come and browse", "ask us about this item" or "buy this now".
 
@@ -70,7 +70,7 @@ For shops that also serve food or drink, the [restaurant and cafe website guide]
 
 ## Help customers narrow down a product range
 
-A short product finder can help when customers ask the same few questions before choosing. In the [DAYBREAK coffee concept](../../concepts/daybreak/), brew method and flavour preferences change a recommendation, and visitors can save coffees to a temporary tasting list. The products are fictional and there is no checkout.
+A short product finder can help when customers ask the same few questions before choosing. In the [DAYBREAK coffee concept](../../concepts/daybreak/), the flavour preference selects the coffee. The brew method changes the explanation shown with that coffee. Visitors can also save coffees to a tasting list for the current visit. The products are fictional and there is no checkout.
 
 For a real shop, first decide which answers actually change the recommendation and how availability should affect the result. Someone who already knows what they want should still be able to browse directly. The [product finder guide](../product-finder-website/) explains how to keep those questions useful and how to handle a visitor whose answers do not match anything you sell.
 
@@ -85,4 +85,4 @@ Use these questions to keep the brief grounded:
 - What should happen if an ordered item is unavailable?
 - Can a customer understand collection arrangements before paying?
 
-I offer [website design in Cheltenham](../../services/web-design-cheltenham/) for businesses that need a clear, workable next step. [Tell me how your shop handles stock and sales today](../../#contact). We can decide whether a catalogue, a focused online range or a fuller store is the right starting point.
+[Tell James how your shop handles stock and what you want customers to do online](../../#contact), from checking availability to paying for collection.

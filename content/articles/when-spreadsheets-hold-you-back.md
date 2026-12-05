@@ -7,13 +7,9 @@ audience: "Small businesses and teams managing important work through spreadshee
 
 # When Spreadsheets Start Getting in the Way: A Practical Guide for Growing Businesses
 
-Spreadsheets are useful. They are quick to start, familiar to most teams and often exactly right for an early calculation, list or report.
+Follow one recent booking, price change or approval through the spreadsheet your business uses. Check who could edit the record, whether you can see the previous version and how the next person knew to act.
 
-The trouble begins when a spreadsheet quietly becomes the system that runs an important part of the business.
-
-If it controls customer information, pricing, bookings, inventory, approvals or the handover between people, the spreadsheet is no longer just a spreadsheet. It is an operational system—usually without clear permissions, reliable history, validation or a safe way to handle growth.
-
-That does not mean every spreadsheet needs replacing. It means the business should decide which parts of the work are genuinely becoming risky or expensive to manage manually.
+If those checks work and errors are easy to catch, a spreadsheet may be a good fit. Repeated copying, unclear responsibility or a change nobody can trace is a reason to look at that particular step. It could need a better template, a connection to another tool or a small piece of custom software.
 
 ## Signs the current process has outgrown its tools
 
@@ -59,8 +55,6 @@ It also means deciding who will own the process after the initial build. Good so
 
 ## A practical starting point
 
-For a Cheltenham business, the first conversation does not need to begin with a technical requirements document. Bring the current spreadsheet, describe the handovers around it and explain where the work becomes frustrating or unreliable.
+Sketch one handover, from the person who enters a record to the person who needs it next. Note the information each person needs, anything they retype and what happens if an entry changes. Column names and made-up values are usually enough to discuss the problem.
 
-Singularity Shift can help turn that into a clear first move: keep the spreadsheet but improve the workflow, connect the tools you already use or build the smallest piece of software that removes the most costly friction.
-
-The goal is not software for its own sake. It is a process that is easier to trust, easier to use and easier to grow.
+For help with [custom software and integrations in Cheltenham](../../services/custom-software-cheltenham/), [describe the handover to James or share a redacted example](../../#contact). Remove customer names, contact details and confidential figures from any example. We can then discuss whether a change to the spreadsheet, an existing tool or a small integration would help.

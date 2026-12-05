@@ -2,7 +2,7 @@
 
 ## Project overview
 
-Static marketing site for Singularity Shift Ltd (`sshift.xyz`), a Cheltenham-based software engineering consultancy. The site uses semantic HTML, standalone CSS and a small progressive-enhancement script, with Vite for local development and build validation.
+Static marketing site for Singularity Shift Ltd (`sshift.xyz`), a Cheltenham product studio with a local website and software service. The site uses semantic HTML, standalone CSS and a small progressive-enhancement script, with Vite for local development and build validation.
 
 ## Commands
 
@@ -23,8 +23,8 @@ GitHub Pages publishes from `main`. Preserve the root `CNAME` file and ensure al
 
 ## Content rules
 
-- Keep the positioning founder-led and Cheltenham-specific.
+- Lead with the products and the Inferenco partnership. Give Cheltenham businesses a clear route to James, relevant work and an enquiry.
 - Do not invent testimonials, client logos, awards or performance metrics.
-- Keep the Inferenco partnership visible and link it to `https://inferenco.com`.
+- Describe Inferenco as the product partnership with Spielcrypto and link to `https://inferenco.com`. Credit Plyapp as a team we contribute to through Inferenco.
 - Core services are full-stack development, Move development, mobile apps, desktop apps and custom software.
 - Maintain accessible contrast, semantic landmarks, keyboard focus states and reduced-motion support.

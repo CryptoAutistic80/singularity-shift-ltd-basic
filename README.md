@@ -1,6 +1,6 @@
 # Singularity Shift Ltd website
 
-The marketing website for [Singularity Shift Ltd](https://sshift.xyz), a founder-led software engineering studio based in Cheltenham, UK.
+The marketing website for [Singularity Shift Ltd](https://sshift.xyz), a Cheltenham product studio that makes apps and games with Inferenco and builds websites and software for local businesses.
 
 ## Local development
 

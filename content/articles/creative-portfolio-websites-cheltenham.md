@@ -1,5 +1,5 @@
 ---
-title: "Creative Portfolio Websites in Cheltenham: Show Your Role and Win the Right Enquiries"
+title: "How to Select Portfolio Work and Credit Your Role"
 description: "Build a creative portfolio website in Cheltenham that gives projects context, handles images well and helps prospective clients understand how to hire you."
 slug: "creative-portfolio-websites-cheltenham"
 audience: "Designers, photographers, artists and other independent creative professionals in Cheltenham."
@@ -12,7 +12,7 @@ order: "37"
 concept: "field-form"
 ---
 
-# Creative Portfolio Websites in Cheltenham: Show Your Role and Win the Right Enquiries
+# How to Select Portfolio Work and Credit Your Role
 
 A creative portfolio needs to show the work and explain enough of it for someone to commission you. A gallery can establish taste, but it may leave a prospective client wondering what you contributed, whether the work was commissioned and how you would approach their project.
 
@@ -81,4 +81,4 @@ Before publishing, check:
 - Important explanations can be reached without hovering or playing animation.
 - The enquiry route asks for information you will actually use.
 
-For [website design in Cheltenham](../../services/web-design-cheltenham/), I can help give your work a clear setting and a practical route to enquiries. [Send me a few representative projects](../../#contact) and the kinds of commission you want to attract, so the portfolio can be organised around them.
+[Tell James what work you want to be hired for and share a project you can show publicly](../../#contact). Include what you made and who else contributed.

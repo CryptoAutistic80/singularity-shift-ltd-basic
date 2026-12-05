@@ -42,7 +42,7 @@ This prevents the visual model from becoming the accidental source of business l
 
 ## Define valid combinations and helpful explanations
 
-Write down any compatibility rules before building the controls. A hypothetical furniture business might offer one base only with larger tops, or one finish only on a particular material. Label such examples as planning examples until the business confirms its real range.
+Write down the compatibility rules before building the controls. Imagine a furniture maker who offers a wide base only with larger table tops. If someone chooses a small top after picking that base, show which bases still fit and let them keep their other choices. Test the rule with the person who prepares orders.
 
 Decide whether unavailable choices should be hidden or shown with an explanation. If changing a material would remove a previously selected option, make that consequence clear before the visitor continues.
 
@@ -78,4 +78,4 @@ A useful prototype includes one common configuration and one awkward rule. An at
 
 Review the visual experience, the invalid-choice explanations and the final handoff together. Then decide how to extend it across the range. The [interactive product guide](../interactive-product-websites/) covers choosing a presentation style; the [ecommerce planning guide](../ecommerce-website-planning/) covers the wider shop.
 
-James provides [website design and development in Cheltenham](../../services/web-design-cheltenham/). [Send your option list, existing catalogue and intended final action](../../#contact) to discuss a configurator that fits the way your business operates.
+[Tell James which product customers can configure and give one combination you cannot supply](../../#contact). Include whether the final choice should create a quote request or a paid order.

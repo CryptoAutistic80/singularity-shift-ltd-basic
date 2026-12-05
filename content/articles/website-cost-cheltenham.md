@@ -13,9 +13,38 @@ order: "11"
 
 # What Affects the Cost of a Website in Cheltenham?
 
-A useful website budget starts with what the site needs to achieve and what work is needed to get there. Two businesses can both ask for a "five-page website" and receive very different quotations because page count describes only part of the job.
+Start with what you can spend in the first year, then compare written quotations for the same job. A five-page site with supplied text and photos involves different work from five pages with a booking system and a content migration.
 
-For a business in Cheltenham, the important question is whether the proposed scope covers the things customers need and whether the ongoing costs are manageable. This guide explains how to compare that scope. It does not present market averages or a price list for Singularity Shift; our projects are priced around the work agreed.
+Singularity Shift prices each project against its agreed scope. Use your own figures in the worksheet below.
+
+## Work out what is available for the build
+
+Use a first-year budget worksheet before asking a developer to fit the work to a number:
+
+- Start with the total cash you can commit to the website in its first year.
+- Subtract confirmed hosting, domain and other recurring charges for that year.
+- Subtract separately quoted content work, such as photography or copywriting.
+- Subtract a reserve you deliberately choose for uncertainty or later changes.
+- The remainder is the amount available for the initial build and launch.
+
+For a purely hypothetical arithmetic example, imagine £3,000 available, £240 in running costs, £400 for content and a £300 reserve. That leaves £2,060 for the build. Every figure here is an invented planning input, not a Singularity Shift quote, a typical market rate or a recommended allowance. Replace them with your actual funds and confirmed costs.
+
+The result is your spending limit, not proof that your full wish list can be delivered within it. A meaningful fixed quotation needs an agreed scope and stated assumptions. If the work does not fit, discuss priorities before committing.
+
+## Questions to put beside every quotation
+
+Request answers to these before comparing totals:
+
+- Is the figure fixed for the stated scope, an estimate, or charged by time?
+- Is VAT applicable, and is it included in the stated figure?
+- Which pages, layouts and features are included?
+- How much content preparation and revision is covered?
+- Which third-party charges will you pay directly?
+- What support is included after launch, and for how long?
+- How are changes outside the agreed scope priced?
+- What access, files and documentation do you receive?
+
+Ask for recurring charges to be shown separately from initial work. Annual renewal costs deserve the same attention as the launch invoice.
 
 ## Separate the build from the running costs
 
@@ -58,39 +87,10 @@ Conversely, a narrower first phase, a clear decision-maker and organised content
 
 Use the [website brief checklist](../website-brief-checklist/) to identify the unknowns before requesting a detailed price. It is more useful to name an uncertainty than hide it inside a broad request for "everything included".
 
-## Work out what is available for the build
-
-Use a first-year budget worksheet before asking a developer to fit the work to a number:
-
-- Start with the total cash you can commit to the website in its first year.
-- Subtract confirmed hosting, domain and other recurring charges for that year.
-- Subtract separately quoted content work, such as photography or copywriting.
-- Subtract a reserve you deliberately choose for uncertainty or later changes.
-- The remainder is the amount available for the initial build and launch.
-
-For a purely hypothetical arithmetic example, imagine £3,000 available, £240 in running costs, £400 for content and a £300 reserve. That leaves £2,060 for the build. Every figure here is an invented planning input, not a Singularity Shift quote, a typical market rate or a recommended allowance. Replace them with your actual funds and confirmed costs.
-
-The result is your spending limit, not proof that your full wish list can be delivered within it. A meaningful fixed quotation needs an agreed scope and stated assumptions. If the work does not fit, discuss priorities before committing.
-
-## Questions to put beside every quotation
-
-Request answers to these before comparing totals:
-
-- Is the figure fixed for the stated scope, an estimate, or charged by time?
-- Is VAT applicable, and is it included in the stated figure?
-- Which pages, layouts and features are included?
-- How much content preparation and revision is covered?
-- Which third-party charges will you pay directly?
-- What support is included after launch, and for how long?
-- How are changes outside the agreed scope priced?
-- What access, files and documentation do you receive?
-
-Ask for recurring charges to be shown separately from initial work. Annual renewal costs deserve the same attention as the launch invoice.
-
 ## Reduce scope deliberately when necessary
 
 If a quotation exceeds the available budget, discuss the smallest complete version of the site. That could mean launching with your main service first, using existing approved photographs or deferring a feature that does not yet have a clear operational owner.
 
 A [website builder or a developer](../website-builder-vs-web-developer/) may suit different budgets and responsibilities. The cheapest route on paper is less useful if nobody has time to maintain it.
 
-For [website projects in Cheltenham](../../services/web-design-cheltenham/), James can help you define a realistic first phase. [Send the outcome, rough budget and any deadline](../../#contact); those details make a scope conversation much more productive.
+For a [website project in Cheltenham](../../services/web-design-cheltenham/), [send James the outcome you need, your rough budget and any deadline](../../#contact) so he can scope a first phase.

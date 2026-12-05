@@ -13,12 +13,12 @@ const textSitemapPath = resolve(rootDir, "sitemap.txt");
 const robotsPath = resolve(rootDir, "robots.txt");
 
 const categories = {
-  design: { title: "Design ideas & working examples", description: "Explore brand, motion and product experiences through original working concepts, with practical advice for your own website." },
   planning: { title: "Plan your website", description: "Choose a developer, compare approaches and turn a rough idea into a clear brief." },
   improve: { title: "Improve an existing website", description: "Find the problems behind slow pages, missed enquiries and difficult updates." },
   functionality: { title: "Bookings, shops & web applications", description: "Work out what customers and staff need to do online before choosing a system." },
   "business-types": { title: "Websites for your kind of business", description: "Different businesses need different journeys, from a trade enquiry to an accommodation booking." },
   software: { title: "Software & business processes", description: "Explore custom tools, scope and practical uses of automation." },
+  design: { title: "Design ideas & working examples", description: "Explore brand, motion and product experiences through original working concepts, with practical advice for your own website." },
 };
 
 const articlePresentation = {
@@ -59,6 +59,28 @@ const articlePresentation = {
   },
 };
 
+// Previous public section links now lead to the equivalent advice in the revised guides.
+const previousGuideBookmarks = {
+  "ai-agents-cheltenham-businesses": {
+    opening: ["the-opportunity-is-real-but-most-businesses-are-still-at-the-early-stage"],
+    "give-it-one-enquiry-and-a-small-set-of-facts": ["where-ai-agents-can-genuinely-help"],
+    "decide-where-the-workflow-should-pause": ["four-things-a-dependable-ai-workflow-needs"],
+    "test-it-against-the-way-staff-already-work": ["when-an-ai-agent-is-not-the-right-first-move", "a-sensible-first-ai-project"],
+  },
+  "applied-ai-cheltenham": {
+    "watch-one-task-from-beginning-to-end": ["start-with-the-work-not-the-model"],
+    "choose-the-smallest-change-that-fits": ["three-practical-places-to-look", "when-ai-is-the-wrong-first-move"],
+    "pick-an-example-that-reveals-the-limits": ["make-trust-part-of-the-design"],
+    "compare-the-trial-with-the-simpler-option": ["build-the-surrounding-system", "a-sensible-first-ai-project"],
+  },
+  "bespoke-software-cost-cheltenham": {
+    opening: ["a-practical-scoping-example"],
+  },
+  "coffee-brand-website-design": {
+    "let-people-browse-or-ask-for-a-recommendation": ["give-browsing-and-guided-choice-their-own-roles"],
+  },
+};
+
 const conceptPresentation = {
   collection: { path: "concepts/", name: "The concept collection", image: "collection-preview.png", alt: "Three working website concepts: DAYBREAK coffee, FIELD / FORM architecture and LUMA lighting", description: "Compare three different website experiences and see the design decisions in action." },
   daybreak: { path: "concepts/daybreak/", name: "DAYBREAK", image: "daybreak-preview.png", alt: "DAYBREAK coffee concept with layered photography, expressive lettering and a flavour finder", description: "Explore layered coffee imagery, a flavour finder and a personal tasting list." },
@@ -70,18 +92,10 @@ const servicePresentation = {
   websites: {
     path: "services/web-design-cheltenham/",
     label: "Website design & development",
-    title: "Planning a new or better website?",
-    description: "Work directly with James on a website that explains your business, shows your work and makes the next step easy.",
-    ctaTitle: "Let’s make your website work for your business.",
-    ctaDescription: "Tell me what you do, who you want to reach and what your current website needs to do better. A rough outline is enough to begin.",
   },
   software: {
     path: "services/custom-software-cheltenham/",
     label: "Custom software & integrations",
-    title: "Have a process you want to improve?",
-    description: "Bring the tools you use and the work that slows you down. We can identify a useful first step, with AI included where it earns its place.",
-    ctaTitle: "Make one difficult piece of work easier.",
-    ctaDescription: "Tell me what happens today, where it becomes frustrating and what a better result would look like. We can shape the scope around the actual problem.",
   },
 };
 
@@ -162,7 +176,7 @@ function safeJson(value) {
   return JSON.stringify(value).replace(/</g, "\\u003c");
 }
 
-function pageHead({ title, description, canonicalUrl, stylesHref, schema, ogType = "article", image = "https://sshift.xyz/assets/social-preview.jpg", imageAlt = "Singularity Shift Ltd — website design and software development" }) {
+function pageHead({ title, description, canonicalUrl, stylesHref, schema, ogType = "article", image = "https://sshift.xyz/assets/studio/guides-share.jpg", imageAlt = "Singularity Shift website and software guides" }) {
   const pageTitle = title + " | Singularity Shift";
   const escapedTitle = escapeHtml(pageTitle);
   const escapedDescription = escapeHtml(description);
@@ -185,6 +199,7 @@ function pageHead({ title, description, canonicalUrl, stylesHref, schema, ogType
     '  <meta name="twitter:title" content="' + escapedTitle + '">',
     '  <meta name="twitter:description" content="' + escapedDescription + '">',
     '  <meta name="twitter:image" content="' + escapeHtml(image) + '">',
+    '  <meta name="twitter:image:alt" content="' + escapeHtml(imageAlt) + '">',
     '  <link rel="canonical" href="' + canonicalUrl + '">',
     '  <link rel="icon" type="image/x-icon" href="' + stylesHref + 'assets/favicon.ico">',
     '  <link rel="preconnect" href="https://fonts.googleapis.com">',
@@ -198,7 +213,7 @@ function pageHead({ title, description, canonicalUrl, stylesHref, schema, ogType
   ].join("\n");
 }
 
-function siteHeader({ assetPrefix, rootHref, articlesHref, ctaHref, articleIndex }) {
+function siteHeader({ assetPrefix, rootHref, articlesHref, articleIndex }) {
   const current = articleIndex ? ' aria-current="page"' : "";
 
   return [
@@ -210,19 +225,16 @@ function siteHeader({ assetPrefix, rootHref, articlesHref, ctaHref, articleIndex
     "      <span>Singularity Shift <small>Ltd</small></span>",
     "    </a>",
     '    <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary navigation">',
-    '      <a href="' + rootHref + 'services/web-design-cheltenham/">Websites</a>',
-    '      <a href="' + rootHref + 'services/custom-software-cheltenham/">Software</a>',
-    '      <a href="' + rootHref + '#work">Work</a>',
-    '      <a href="' + rootHref + 'concepts/">Concepts</a>',
+    '      <a href="' + rootHref + '#products">Products</a>',
+    '      <a href="' + rootHref + '#work">Selected work</a>',
+    '      <a href="' + rootHref + '#services">For local businesses</a>',
     '      <a href="' + articlesHref + '"' + current + ">Guides</a>",
-    '      <a href="' + rootHref + '#about">About</a>',
-    '      <a class="mobile-contact" href="' + ctaHref + '">Contact</a>',
+    '      <a href="' + rootHref + '#contact">Contact</a>',
     "    </nav>",
     '    <div class="nav-actions">',
     '      <button class="menu-toggle button button-small button-ghost" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false">',
     '        <span data-menu-label>Menu</span>',
     "      </button>",
-    '      <a class="button button-small button-accent" href="' + ctaHref + '">Contact</a>',
     "    </div>",
     "  </div>",
     "</header>",
@@ -244,16 +256,12 @@ function siteFooter({ assetPrefix, rootHref }) {
   ].join("\n");
 }
 
-function cardMarkup(article, position) {
+function cardMarkup(article) {
   const presentation = article.presentation;
-  const number = String(position + 1).padStart(2, "0");
 
   return [
     '<a class="article-card" href="./' + article.slug + '/">',
-    '  <span class="article-card__topline">',
-    '    <span class="article-card__number">' + number + "</span>",
-    '    <span class="article-card__topic">' + escapeHtml(presentation.topic) + "</span>",
-    "  </span>",
+    '  <span class="article-card__topic">' + escapeHtml(presentation.topic) + "</span>",
     "  <h3>" + escapeHtml(article.title) + "</h3>",
     "  <p>" + escapeHtml(article.description) + "</p>",
     '  <span class="article-card__read">Read guide · ' + article.readMinutes + ' min</span>',
@@ -295,8 +303,8 @@ function renderIndex(articles) {
   const schema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Website Guides for Cheltenham Businesses",
-    description: "Practical guides to choosing a website developer, planning a build and improving your business website.",
+    name: "Website and software guides for Cheltenham businesses",
+    description: "Advice for Cheltenham businesses on website costs, writing a brief, improving enquiries, taking bookings and choosing software for everyday work.",
     url: "https://sshift.xyz/articles/",
     mainEntity: {
       "@type": "ItemList",
@@ -307,27 +315,31 @@ function renderIndex(articles) {
   };
   return [
     pageHead({
-      title: "Website Guides for Cheltenham Businesses",
-      description: "Choosing a website builder or developer in Cheltenham? Explore practical guides to costs, redesigns, local search, bookings and better business websites.",
+      title: schema.name, description: schema.description,
       canonicalUrl: "https://sshift.xyz/articles/", stylesHref: "../", schema, ogType: "website",
     }),
     '<body class="article-page article-index-page">',
-    siteHeader({ assetPrefix: "../", rootHref: "../", articlesHref: "./", ctaHref: "../#contact", articleIndex: true }),
+    siteHeader({ assetPrefix: "../", rootHref: "../", articlesHref: "./", articleIndex: true }),
     '<main id="main-content" class="article-main">',
     '<section class="article-index-hero" aria-labelledby="articles-title"><div class="shell article-index-hero__copy">',
-    '<p class="eyebrow">Cheltenham · Website &amp; software guides</p>',
-    '<h1 id="articles-title">A clearer plan for <em>your website.</em></h1>',
-    '<p class="article-lede">Choosing a website builder or developer in Cheltenham? Find useful answers about costs, the right approach and what your customers need from your site.</p>',
-    '<p class="article-index-hero__note">' + articles.length + ' practical guides · James Walford, Cheltenham</p>',
+    '<p class="eyebrow">For Cheltenham businesses</p>',
+    '<h1 id="articles-title">Website and software guides</h1>',
+    '<p class="article-lede">Planning a website, improving an existing one or choosing software for your business? Start with the question you want to answer.</p>',
+    '<nav class="article-start-links" aria-label="Common website questions">',
+    '  <a href="./website-cost-cheltenham/">What affects the cost of a website?</a>',
+    '  <a href="./website-brief-checklist/">What should I put in a website brief?</a>',
+    '  <a href="./website-not-getting-enquiries/">Why is my website getting so few enquiries?</a>',
+    '  <a href="./website-booking-system/">How can customers book through my website?</a>',
+    '</nav>',
     '</div></section>',
     '<section class="article-index-section" aria-labelledby="reading-title"><div class="shell">',
-    '<div class="article-index-heading"><div><p class="eyebrow eyebrow-dark">Start with your question</p><h2 id="reading-title">What are you working on?</h2></div>',
-    '<p>Browse the guides, or <a class="text-link" href="../services/web-design-cheltenham/">explore website design and development</a> if you are ready to discuss a project.</p></div>',
+    '<div class="article-index-heading"><h2 id="reading-title">Browse by topic</h2>',
+    '<p>For help with a project, see our <a href="../services/web-design-cheltenham/">website design services</a> or <a href="../services/custom-software-cheltenham/">custom software and integrations</a>.</p></div>',
     '<nav class="article-topics" aria-label="Guide topics">' + groups.map((group) => '<a href="#' + group.id + '">' + escapeHtml(group.title) + ' <span>' + group.articles.length + '</span></a>').join("") + '</nav>',
     groups.map((group) => [
       '<section class="article-category" aria-labelledby="' + group.id + '">',
       '<div class="article-category-heading"><h2 id="' + group.id + '">' + escapeHtml(group.title) + '</h2><p>' + escapeHtml(group.description) + '</p></div>',
-      '<div class="article-grid">', group.articles.map((article) => cardMarkup(article, articles.indexOf(article))).join("\n"), '</div></section>',
+      '<div class="article-grid">', group.articles.map(cardMarkup).join("\n"), '</div></section>',
     ].join("\n")).join("\n"),
     '</div></section></main>',
     siteFooter({ assetPrefix: "../", rootHref: "../" }),
@@ -353,33 +365,35 @@ function relatedMarkup(article, articles) {
     .join("\n");
 }
 
-function renderConceptArticleBody(article) {
-  const body = renderMarkdown(article.body);
+function renderArticleBody(article) {
+  const bookmarks = previousGuideBookmarks[article.slug] ?? {};
+  const anchorsAt = (section) => (bookmarks[section] ?? [])
+    .map((id) => '<span id="' + id + '" aria-hidden="true"></span>').join("");
+  const body = renderMarkdown(article.body)
+    .replace("<p>", "<p>" + anchorsAt("opening"))
+    .replace(/<h2 id="([^"]+)">/g, (heading, id) => heading + anchorsAt(id))
+    .replace('href="../../#contact"', 'href="../../#contact" id="article-cta-title"');
   const concept = conceptPresentation[article.concept];
-  if (!concept) return body;
-  const preview = [
+  const preview = concept ? [
     '<figure class="article-concept" data-concept="' + escapeHtml(article.concept) + '">',
     '<a class="article-concept__image" href="../../' + concept.path + '" aria-label="Explore ' + escapeHtml(concept.name) + ', a working website concept"><img src="../../concepts/assets/' + concept.image + '" alt="' + escapeHtml(concept.alt) + '" width="1425" height="990" loading="lazy"></a>',
     '<figcaption><p class="article-concept__eyebrow">See the idea in action</p>',
     '<p class="article-concept__title">' + escapeHtml(concept.name) + '</p>',
     '<p>' + escapeHtml(concept.description) + '</p>',
     '<p class="article-concept__note">Original concepts for fictional brands, created by Singularity Shift.</p>',
-    '<div class="article-concept__links"><a href="../../' + concept.path + '">Try the working concept <span aria-hidden="true">↗</span></a><a href="../../#contact">Discuss an idea like this <span aria-hidden="true">→</span></a></div>',
+    '<div class="article-concept__links"><a href="../../' + concept.path + '">Explore the working example <span aria-hidden="true">→</span></a></div>',
     '</figcaption></figure>',
-  ].join("\n");
-  const firstSection = body.indexOf('<h2 ');
-  return firstSection === -1 ? body + preview : body.slice(0, firstSection) + preview + "\n" + body.slice(firstSection);
+  ].join("\n") : "";
+  const guideNavigation = [renderContents(article), preview].filter(Boolean).join("\n");
+  const firstSection = body.indexOf("<h2 ");
+  return firstSection === -1 ? body + "\n" + guideNavigation :
+    body.slice(0, firstSection) + guideNavigation + "\n" + body.slice(firstSection);
 }
 
 function renderArticle(article, articles) {
   const presentation = article.presentation;
   const service = servicePresentation[presentation.service];
   const concept = conceptPresentation[article.concept];
-  const message = concept
-    ? 'Hi James, I would like to discuss a website project. I found your guide: "' + article.title + '" (' + concept.name + ').'
-    : "Hi James, I'd like to discuss a website or software project.";
-  const whatsappHref = "https://wa.me/447540456767?text=" + encodeURIComponent(message);
-
   return [
     pageHead({
       title: article.title,
@@ -394,7 +408,6 @@ function renderArticle(article, articles) {
       assetPrefix: "../../",
       rootHref: "../../",
       articlesHref: "../",
-      ctaHref: "../../#contact",
       articleIndex: false,
     }),
     '<main id="main-content" class="article-main">',
@@ -404,42 +417,22 @@ function renderArticle(article, articles) {
     '      <p class="eyebrow eyebrow-dark">' + escapeHtml(presentation.topic) + "</p>",
     '      <h1 id="article-title">' + escapeHtml(article.title) + "</h1>",
     '      <p class="article-detail-intro__description">' + escapeHtml(article.description) + "</p>",
-    '      <p class="article-detail-intro__audience">By <a href="../../#about" rel="author"><strong>James Walford</strong></a> · Website designer &amp; software developer, Cheltenham</p>',
+    '      <p class="article-detail-intro__audience">By <a href="../../#about" rel="author"><strong>James Walford</strong></a> · Singularity Shift, Cheltenham</p>',
     '      <p class="article-detail-intro__audience">' + article.readMinutes + ' min read · <strong>For:</strong> ' + escapeHtml(article.audience) + '</p>',
     "    </div>",
     "  </section>",
     '  <section class="article-detail-body">',
     '    <div class="shell article-detail-grid">',
     '      <article class="article-prose">',
-    renderContents(article),
-    renderConceptArticleBody(article),
+    renderArticleBody(article),
     "      </article>",
-    '      <aside class="article-aside" aria-label="Work with Singularity Shift">',
-    '        <p class="article-aside__title">' + escapeHtml(service.title) + '</p>',
-    '        <p>' + escapeHtml(service.description) + '</p>',
-    '        <p><a href="../../' + service.path + '">' + escapeHtml(service.label) + ' →</a></p>',
-    '        <a class="button button-dark" href="../../#contact">Tell me about your project</a>',
-    '        <div class="article-aside__divider"></div>',
-    '        <p><strong>Continue reading</strong></p>',
+    '      <aside class="article-aside" aria-labelledby="related-guides-title">',
+    '        <h2 id="related-guides-title" class="article-aside__title">Related guides</h2>',
     "        <ul>",
     relatedMarkup(article, articles),
     "        </ul>",
+    '        <p class="article-aside__service">Related service<br><a href="../../' + service.path + '">' + escapeHtml(service.label) + '</a></p>',
     "      </aside>",
-    "    </div>",
-    "  </section>",
-    '  <section class="article-cta" aria-labelledby="article-cta-title">',
-    '    <div class="shell article-cta__grid">',
-    "      <div>",
-    '        <p class="eyebrow">Work directly with James</p>',
-    '        <h2 id="article-cta-title">' + escapeHtml(service.ctaTitle) + '</h2>',
-    "      </div>",
-    "      <div>",
-    '        <p>' + escapeHtml(service.ctaDescription) + '</p>',
-    '        <div class="contact-actions">',
-    '          <a class="button button-accent" href="../../#contact">Tell me about your project</a>',
-    '          <a class="button button-ghost button-whatsapp" href="' + escapeHtml(whatsappHref) + '" target="_blank" rel="noopener noreferrer"><svg class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/></svg><span>Message James on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></span></a>',
-    '        </div>',
-    "      </div>",
     "    </div>",
     "  </section>",
     "</main>",

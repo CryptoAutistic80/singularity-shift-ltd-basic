@@ -7,7 +7,7 @@ category: "business-types"
 topic: "Charity and community websites"
 label: "Charities"
 service: "websites"
-related: "consultant-websites-cheltenham,creative-portfolio-websites-cheltenham"
+related: "mobile-friendly-website,website-ownership-handover"
 order: "36"
 ---
 
@@ -71,6 +71,6 @@ Use this checklist with someone unfamiliar with the organisation:
 - Read key pages on a phone and navigate forms using a keyboard.
 - Confirm that someone owns each page requiring regular updates.
 
-The [consultant website guide](../consultant-websites-cheltenham/) offers additional ideas for explaining a service and showing evidence without overstating outcomes.
+Use the [phone usability check](../mobile-friendly-website/) for the support and donation routes. The [ownership and handover guide](../website-ownership-handover/) covers the accounts a charity should still be able to reach when a volunteer or supplier leaves.
 
-I build [websites in Cheltenham](../../services/web-design-cheltenham/) with clear information and manageable upkeep in mind. [Tell me which audiences your organisation serves](../../#contact), and which website tasks are currently hardest for your team to maintain.
+[Tell James which of your support, volunteering or donation routes needs attention](../../#contact), and who will look after it once the site is live.

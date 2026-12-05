@@ -13,6 +13,7 @@ const files = ["index.html", "articles/index.html", "concepts/index.html"];
 const titles = new Set();
 const descriptions = new Set();
 const articleUrls = [];
+const guideShareImage = origin + "/assets/studio/guides-share.jpg";
 const sizes = [];
 for (const sourceFile of sources) {
   const text = await readFile(resolve(root, "content/articles", sourceFile), "utf8");
@@ -46,16 +47,23 @@ for (const sourceFile of sources) {
   assert(html.includes('rel="author"'), `${file}: missing author link`);
   const service = meta.service === "software" || ["applied-ai-cheltenham", "ai-agents-cheltenham-businesses", "bespoke-software-cost-cheltenham", "when-spreadsheets-hold-you-back"].includes(meta.slug) ? "custom-software-cheltenham" : "web-design-cheltenham";
   assert(html.includes(`href="../../services/${service}/"`), `${file}: missing appropriate service route`);
-  assert(html.includes('href="../../#contact"'), `${file}: missing enquiry route`);
+  const sourceEnquiries = body.match(/\[[^\]]+\]\(\.\.\/\.\.\/#contact\)/g) || [];
+  const renderedEnquiries = html.match(/href="\.\.\/\.\.\/#contact"/g) || [];
+  assert(sourceEnquiries.length === 1, `${sourceFile}: expected one enquiry link written for this guide`);
+  assert(renderedEnquiries.length === 2, `${file}: expected one guide enquiry and one global contact link`);
+  assert(html.includes('href="../../#products"'), `${file}: missing product navigation`);
+  const socialImage = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+  const socialAlt = html.match(/<meta property="og:image:alt" content="([^"]+)"/)?.[1];
+  assert(socialImage && html.includes('name="twitter:image" content="' + socialImage + '"'), `${file}: inconsistent share images`);
+  assert(socialAlt && html.includes('name="twitter:image:alt" content="' + socialAlt + '"'), `${file}: missing share image description`);
   if (meta.concept) {
     const routes = { collection: "concepts/", daybreak: "concepts/daybreak/", "field-form": "concepts/field-form/", luma: "concepts/luma/" };
     assert(Object.hasOwn(routes, meta.concept), `${sourceFile}: unknown concept`);
     assert(html.includes(`data-concept="${meta.concept}"`), `${file}: missing working example preview`);
     assert(html.includes(`href="../../${routes[meta.concept]}"`), `${file}: missing matching demo link`);
-    const socialImage = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
     assert(socialImage?.startsWith(origin + "/concepts/assets/"), `${file}: missing concept social image`);
-    const whatsapp = [...html.matchAll(/href="(https:\/\/wa\.me\/[^" ]+)"/g)].map(match => new URL(decode(match[1])));
-    assert(whatsapp.some(url => url.searchParams.get("text")?.includes(meta.title)), `${file}: missing article context in enquiry link`);
+  } else {
+    assert(socialImage === guideShareImage, `${file}: expected guide share image`);
   }
 
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap((match) => {
@@ -117,7 +125,35 @@ const getPage = async (file) => {
   if (!pageCache.has(file)) pageCache.set(file, await readFile(resolve(root, file), "utf8"));
   return pageCache.get(file);
 };
+async function checkInternalLinks(file, directory = "") {
+  const page = directory + file;
+  const html = await getPage(page);
+  let checked = 0;
+  for (const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
+    const href = decode(match[1]);
+    const url = new URL(href, `${origin}/${file}`);
+    if (url.origin !== origin) continue;
+    checked++;
+    const path = decodeURIComponent(url.pathname).slice(1);
+    let target = directory + path;
+    try {
+      if ((await stat(resolve(root, target))).isDirectory()) {
+        target += (target.endsWith("/") || !target ? "" : "/") + "index.html";
+        assert((await stat(resolve(root, target))).isFile(), `${page}: missing directory index ${href}`);
+      }
+      if (url.hash) {
+        const targetHtml = await getPage(target);
+        const anchor = decodeURIComponent(url.hash.slice(1));
+        assert([...targetHtml.matchAll(/\bid="([^"]+)"/g)].some((item) => item[1] === anchor), `${page}: broken anchor ${href}`);
+      }
+    } catch { failures.push(`${page}: broken internal link ${href}`); }
+  }
+  return checked;
+}
+
+const socialImages = new Set();
 let checkedLinks = 0;
+let builtLinks = 0;
 for (const file of files) {
   let html;
   try { html = await getPage(file); } catch { continue; }
@@ -126,28 +162,23 @@ for (const file of files) {
   const isFictionalDemo = file.startsWith("concepts/") && file !== "concepts/index.html";
   const isNoindex = /<meta\s+[^>]*name="robots"[^>]*content="[^"]*noindex/.test(html);
   assert(isNoindex === (isFictionalDemo || draftPages.has(file)), `${file}: incorrect indexing directive`);
-  for (const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
-    const href = decode(match[1]);
-    const url = new URL(href, `${origin}/${file}`);
-    if (url.origin !== origin) continue;
-    checkedLinks++;
-    const path = decodeURIComponent(url.pathname);
-    let target = path.endsWith("/") ? `${path}index.html` : path;
-    try {
-      const info = await stat(resolve(root, "." + target));
-      if (info.isDirectory()) {
-        target += "/index.html";
-        assert((await stat(resolve(root, "." + target))).isFile(), `${file}: missing directory index ${href}`);
-      }
-      if (url.hash) {
-        const targetHtml = await getPage(target.slice(1));
-        const anchor = decodeURIComponent(url.hash.slice(1));
-        assert([...targetHtml.matchAll(/\bid="([^"]+)"/g)].some((item) => item[1] === anchor), `${file}: broken anchor ${href}`);
-      }
-    } catch { failures.push(`${file}: broken internal link ${href}`); }
+  for (const match of html.matchAll(/<meta\s+(?:property|name)="(?:og|twitter):image"\s+content="([^"]+)"/g)) {
+    const image = new URL(decode(match[1]), origin);
+    if (image.origin === origin) socialImages.add(decodeURIComponent(image.pathname));
   }
+  checkedLinks += await checkInternalLinks(file);
+  builtLinks += await checkInternalLinks(file, "dist/");
+}
+for (const image of socialImages) {
+  try {
+    const source = await readFile(resolve(root, "." + image));
+    const built = await readFile(resolve(root, "dist", "." + image));
+    assert(built.equals(source), `Sharing image differs in the production build: ${image}`);
+  } catch { failures.push(`Sharing image missing at its public path: ${image}`); }
 }
 const index = await getPage("articles/index.html");
+assert(index.includes('href="../#products"'), "Guide hub is missing its product navigation");
+assert(index.includes('property="og:image" content="' + guideShareImage + '"'), "Guide hub is missing its guide share image");
 const sitemap = await readFile(resolve(root, "sitemap.xml"), "utf8");
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => decode(match[1]));
 assert(sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'), "Sitemap namespace invalid");
@@ -166,6 +197,6 @@ assert(articleDirectories.length === sources.length && articleDirectories.every(
 if (failures.length) {
   console.error(failures.join("\n")); process.exitCode = 1;
 } else {
-  console.log(`Validated ${sources.length} articles, ${files.length} HTML pages, ${sitemapUrls.length} sitemap URLs and ${checkedLinks} internal links/anchors.`);
+  console.log(`Validated ${sources.length} articles, ${files.length} HTML pages, ${sitemapUrls.length} sitemap URLs and ${checkedLinks} internal links/anchors (${builtLinks} in the production output).`);
   console.log(`Article words: ${sizes.reduce((total, item) => total + item.words, 0)} total; ${Math.min(...sizes.map((item) => item.words))}–${Math.max(...sizes.map((item) => item.words))} per guide.`);
 }

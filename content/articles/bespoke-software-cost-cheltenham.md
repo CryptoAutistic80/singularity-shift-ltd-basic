@@ -7,15 +7,13 @@ audience: "People researching a bespoke software project, integration, web appli
 
 # What Affects the Cost of Bespoke Software in Cheltenham?
 
-There is no honest fixed price for bespoke software before the problem is understood.
+Imagine a Cheltenham team that copies customer enquiries out of email into a spreadsheet. A form that collects those details in one place could solve the copying problem. Add staff accounts, reminders, assignment rules and a link to a customer database, and the team is commissioning a different piece of software.
 
-That is not an attempt to be vague. Two projects that sound similar on paper can involve very different levels of uncertainty, integration, data handling, user journeys and ongoing responsibility. A small internal tool can be the right answer for one business; another may need a customer-facing application, a difficult integration or a careful recovery of an existing system.
-
-The useful question is not simply “what does software cost?” It is “what is the smallest piece of work that solves the problem well enough to be worth doing?”
+This is an illustrative example. Both versions might appear in a brief as “an enquiry system”. To compare quotes, say which version you need, what can wait and which existing tools must keep working. Those decisions, and what it will cost to run the software afterwards, give the price some meaning.
 
 ## What actually affects the cost?
 
-The main factors are usually practical rather than fashionable.
+Ask the people preparing a quote to explain which of these factors account for the work they have allowed.
 
 ### 1. How clear the problem is
 
@@ -57,14 +55,6 @@ Not every project needs to begin with a large commitment. Depending on the situa
 
 The point is to spend early effort where it reduces the most uncertainty.
 
-## A practical scoping example
-
-Imagine a small team that copies enquiry details from email into a spreadsheet. This is an illustrative example, not a client case study.
-
-One possible first phase is a simple enquiry form that records the information in one place. A larger version might add staff accounts, permissions, assignment, reminders and a connection to the team’s existing customer database.
-
-Both could be described as an enquiry system, but they involve different amounts of design, development, testing and ongoing care. Agreeing which version solves the immediate problem makes a quote more useful than pricing the label alone.
-
 ## Remember the costs after launch
 
 Discuss hosting, domain names, third-party subscriptions and any support or maintenance you need. For an existing system, ask whether data migration, staff training and handover are included in the initial scope.
@@ -86,6 +76,6 @@ That is particularly important for people commissioning software for the first t
 
 ## Start with the problem you need solved
 
-Singularity Shift works with individuals, founders, teams and larger organisations. Whether the need is a focused improvement, a web application, mobile or desktop software, an integration or a technical rescue, the first step is to describe the outcome and what is getting in the way.
+The [custom software service](../../services/custom-software-cheltenham/) covers integrations, internal tools and improvements to existing systems.
 
-From there, the scope and cost can be shaped around the work itself—not forced into a package that does not fit.
+[Describe to James the first job the software needs to do and which existing system it must work with](../../#contact). A rough description is enough to discuss what belongs in the first quote.

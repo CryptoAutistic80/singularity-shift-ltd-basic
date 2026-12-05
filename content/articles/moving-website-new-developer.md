@@ -13,9 +13,7 @@ order: "16"
 
 # Moving Your Website to a New Developer: A Practical Checklist
 
-Changing the person who looks after your website can feel more complicated than changing the website itself. The domain may be in one account, hosting in another, and business email connected to settings nobody has looked at for years.
-
-A careful transfer begins with understanding those dependencies. If you are moving a Cheltenham business website to a new developer, the first task is to establish what exists and who can access it. A new design can follow once the handover is understood.
+Before moving a website to a new developer, find out who controls the domain, hosting and business email. They may sit with three different providers. List what customers and staff must still be able to do on the day of the move, including sending an enquiry and receiving the email.
 
 This is a practical planning checklist, not advice about interpreting or ending a contract.
 
@@ -86,4 +84,4 @@ Confirm who now receives renewal notices, holds administrative access and handle
 
 Our [website ownership and handover guide](../website-ownership-handover/) covers the records worth keeping. If the move includes substantial changes, use the [redesign guide](../website-redesign-cheltenham/) to decide what should be retained or rebuilt.
 
-Singularity Shift offers [website development in Cheltenham](../../services/web-design-cheltenham/), including discussions about existing sites. [Send James the site address and the reason for the move](../../#contact). You can describe the access you have without sharing passwords in the initial enquiry.
+[Send James the site address and say who currently manages the domain, hosting and email](../../#contact). Provider names are enough for an initial conversation.

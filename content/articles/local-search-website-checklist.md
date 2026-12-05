@@ -13,9 +13,9 @@ order: "24"
 
 # A Local Search Website Checklist for Cheltenham Businesses
 
-Being found locally involves more than placing "Cheltenham" in every heading. A potential customer needs to find a relevant result, understand what you provide and feel confident enough to contact you. Your website and your business information should support that whole journey.
+Pick one service you offer in Cheltenham. Check whether a customer can find accurate business details, whether the service page answers their question and whether they can make an enquiry. Record what you see at each step so you know where an improvement is needed.
 
-This checklist helps a Cheltenham business identify useful improvements before paying for a large batch of pages or a promise of first place. It separates the information you can improve from the decisions Google makes about displaying results.
+A Business Profile, a page indexed by Google and a useful customer enquiry are three different things to check. Each has its own evidence.
 
 ## Understand the website and Business Profile separately
 
@@ -67,4 +67,4 @@ Record meaningful changes and allow enough data to compare similar periods. Sear
 
 If visitors arrive but do not contact you, use the [website enquiry checklist](../website-not-getting-enquiries/) to examine the next stage. Discovery and enquiry quality need attention together.
 
-I help businesses build clear, usable [websites in Cheltenham](../../services/web-design-cheltenham/). [Send James your website and the service you want people to find](../../#contact), and we can scope improvements around genuine customer questions and the evidence available.
+[Send James the page for one service you want customers to find](../../#contact) and describe where people seem to lose their way.

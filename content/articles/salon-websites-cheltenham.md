@@ -7,15 +7,23 @@ category: "business-types"
 topic: "Salon websites"
 label: "Salons"
 service: "websites"
-related: "consultant-websites-cheltenham,independent-shop-websites-cheltenham"
+related: "website-booking-system,consultant-websites-cheltenham,independent-shop-websites-cheltenham"
 order: "34"
 ---
 
 # Salon Websites in Cheltenham: Make Choosing and Booking an Appointment Easier
 
-A salon website should help someone choose an appropriate appointment, not simply send everyone to a booking calendar. New customers may be unsure which service name applies to them, whether a consultation is needed or how much time to allow.
+A new customer looking for a colour change may need a consultation before a full appointment. If that is how your salon works, use the same service name on the website, in the booking calendar and in the confirmation. A visitor should be able to tell what to book, how long it will take and what happens next.
 
-That uncertainty creates work for the team and can lead to unsuitable bookings. A useful website for a Cheltenham salon explains the choices in familiar language, then connects each choice to the right booking route.
+Use the same check for cuts, treatments and barber appointments where the choice of service affects the time reserved.
+
+## Example: a first visit for a colour change
+
+Imagine someone new to Cheltenham looking for a salon to discuss changing their hair colour. This is a hypothetical visitor journey, not a claim about work completed for a salon.
+
+The visitor sees a short explanation of the salon's approach to new colour enquiries. It directs them to a consultation where that is the business's actual first step. The booking screen uses the same service name and explains the appointment length and any charge.
+
+The confirmation makes clear what has been booked and how to contact the salon with a question. That journey gives the team a better chance to prepare than a customer guessing at the longest colour slot available.
 
 ## Look at your service menu through new eyes
 
@@ -23,7 +31,7 @@ The names that make sense to regular customers may be confusing to someone booki
 
 For a hair salon, this might mean explaining the difference between a consultation, a cut and finish, and a colour appointment. Where time or price depends on hair length, the stylist or another relevant factor, explain how the customer should choose.
 
-Keep the service description and booking system consistent. A visitor should not read one name on the website and then have to guess which differently named option represents it in the calendar.
+Match each service description to its name and duration in the calendar. The [online booking guide](../website-booking-system/) explains how appointment lengths, deposits and confirmations fit together.
 
 If a service requires a preliminary appointment or another step under your salon's own process, make that sequence clear. The website should reflect your professional procedures accurately; it should not invent treatment advice.
 
@@ -42,14 +50,6 @@ Customers should be able to find the practical arrangements before they commit. 
 Use the actual wording agreed for your business, and keep the website and booking provider aligned. If an online booking is a request awaiting confirmation, state that explicitly in the interface and follow-up message.
 
 Think about the customer who needs help. A clearly displayed telephone number or enquiry option matters when someone cannot identify the right service or cannot use the online calendar.
-
-## Example: a first visit for a colour change
-
-Imagine someone new to Cheltenham looking for a salon to discuss changing their hair colour. This is a hypothetical visitor journey, not a claim about work completed for a salon.
-
-The visitor sees a short explanation of the salon's approach to new colour enquiries. It directs them to a consultation where that is the business's actual first step. The booking screen uses the same service name and explains the appointment length and any charge.
-
-The confirmation makes clear what has been booked and how to contact the salon with a question. That journey gives the team a better chance to prepare than a customer guessing at the longest colour slot available.
 
 ## Show the experience without promising identical results
 

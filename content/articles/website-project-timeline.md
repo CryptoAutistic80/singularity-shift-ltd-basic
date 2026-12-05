@@ -13,11 +13,22 @@ order: "14"
 
 # Planning a Website Project Timeline: What Needs to Happen Before Launch
 
-"How long will the website take?" is a reasonable question, but the useful answer depends on more than the build. Content, decisions, access and the checks before launch all belong in the schedule.
+Start with what must work on launch day. Announcing a service, taking the first booking and fulfilling an order have different dependencies. For each one, put the task, its owner, a due date and the decision or access it depends on in the same place.
 
-If your Cheltenham business has an opening date or a campaign planned, share that date early. A developer can then help you identify what must be ready, which tasks depend on other people and whether the first version should have a narrower scope.
+## An illustrative dependency plan
 
-This guide describes a planning sequence. It is not a delivery promise or a standard timetable for every project.
+Copy one line per task into a shared list.
+
+> [Task] — responsible person [name], due [date], waiting for [decision, material or access].
+
+For a fictional business announcing a new repair service on 18 May, the list might look like this.
+
+- The owner approves the repair categories by 4 May once the workshop confirms which jobs it can take.
+- The developer prepares the service page by 8 May using the approved categories and photographs.
+- The person handling enquiries tests the form by 12 May after the receiving inbox is confirmed.
+- The owner approves launch by 15 May once the test message arrives and the previous supplier has confirmed domain access.
+
+This is an example of working back from an announcement. Use the dates and owners that apply to your project, and update the list when a dependency moves.
 
 ## Start with the deadline and its meaning
 
@@ -74,14 +85,6 @@ Connecting the live domain is a separate milestone from approving a preview. Che
 Keep the previous site or a recovery option available where practical until the new setup has been verified. Agree who makes the launch decision and who will be available to resolve a problem.
 
 After launch, provide the promised access, documentation and walkthrough. A project is not usefully handed over if the owner cannot find the accounts or understand routine responsibilities.
-
-## An illustrative dependency plan
-
-Imagine a Cheltenham business wants a site ready for a new service announcement. This is a hypothetical example.
-
-The developer can begin page structure while the owner prepares service details. Final design approval depends on those details. The enquiry form can be built early, but it cannot be fully checked until the destination inbox is confirmed. Launch depends on domain access held by the previous supplier.
-
-Putting those dependencies on one list reveals the critical tasks. Asking the developer to work faster will not resolve missing domain access or an unapproved service description.
 
 ## Keep the schedule useful as the project changes
 

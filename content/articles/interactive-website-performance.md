@@ -16,7 +16,7 @@ order: "11"
 
 An ambitious website has more than one kind of performance to consider. The first screen should arrive promptly, the controls should respond, and an interactive scene should remain comfortable as someone uses it. A page that loads quickly can still struggle when a visitor starts scrolling or changing options.
 
-If you are commissioning an interactive website for a Cheltenham business, discuss these expectations while the design is taking shape. It is easier to choose a suitable experience early than to discover near launch that its central effect needs a much more powerful device than your customers use.
+If you are commissioning a new feature, choose a representative phone and a task you can try together before signing off the design. If an existing site is already slow, start with the [slow website guide](../slow-website-fixes/) to find out which task is affected.
 
 ## Set a budget for the experience
 
@@ -74,6 +74,6 @@ Check the first visit as well as a repeat visit, and include a slower connection
 
 Document the important limits and alternatives so future product images, models or marketing tools can be assessed against them. A later addition should not silently undo the choices that made the original experience usable.
 
-For an existing site that already feels slow, begin with the [general website speed guide](../slow-website-fixes/). For a new motion-heavy design, read about [accessible website animation](../website-animation-accessibility/) alongside the creative brief.
+Include [accessible website animation](../website-animation-accessibility/) in the creative brief if the feature changes as someone scrolls.
 
-James builds [websites and interactive experiences in Cheltenham](../../services/web-design-cheltenham/). [Share the effect you have in mind and the task it should help customers complete](../../#contact) to discuss a practical way to deliver it.
+[Tell James which interaction you are planning and what a customer should be able to do on their phone](../../#contact).

@@ -49,7 +49,7 @@ The [creative portfolio guide](../creative-portfolio-websites-cheltenham/) also 
 
 Imagine a Cheltenham founder considering help with a messy handover between customer enquiries and delivery. This is a hypothetical example.
 
-They reach a service page that describes this situation and explains what an initial review covers. A short sample output shows the kinds of decisions a review could inform, clearly labelled as a sample.
+They reach a service page that describes this situation and explains what an initial review covers. A sample handover map shows who records the enquiry, what details the delivery team needs and who confirms the start date. The page labels it as a sample, so the founder can judge the deliverable on its own terms.
 
 The enquiry form asks what is happening, who is affected and whether there is a deadline. It does not require the founder to choose from a long list of unfamiliar consulting terms. The consultant can prepare a relevant conversation, while the founder understands that submitting the form has not committed them to an engagement.
 
@@ -72,4 +72,4 @@ Before signing off a consultant website, check:
 - Does the visitor know what happens after an enquiry?
 - Are Cheltenham, remote work and any travel arrangements described accurately?
 
-My [website design work in Cheltenham](../../services/web-design-cheltenham/) starts with this kind of clarity. [Share the questions you are repeatedly asked before a client engages you](../../#contact), and we can turn those into a site that supports a more informed first conversation.
+[Tell James which question clients ask most often before engaging you](../../#contact) and what you usually give them at the end of that first piece of work.

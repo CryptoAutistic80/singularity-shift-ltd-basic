@@ -13,9 +13,13 @@ order: "25"
 
 # Adding Online Booking to a Cheltenham Business Website
 
-A booking button is easy to describe. The harder part is deciding what a booking means for your business. Does it reserve a place immediately, request an appointment for approval, or hold a slot while the customer pays? Those choices affect the whole system.
+Decide what a visitor receives when they choose a slot. Three common arrangements need different wording and different rules for the diary.
 
-For a Cheltenham business adding appointments, classes or reservations to an existing website, begin with the real diary and the people who manage it. The website should support a process your team can run reliably.
+- A **request** sends the preferred time to staff. The customer receives confirmation once someone accepts it.
+- A **confirmed reservation** takes the place out of the available diary and tells the customer what they have booked.
+- A **payment hold** keeps a place available to that customer for a stated period while they pay. The system must release it or confirm it when the hold ends.
+
+Work through the arrangement you use with the people who answer the phone and manage the diary. They need to see the same availability as the customer.
 
 ## Write down one complete booking
 
@@ -70,4 +74,4 @@ Compare subscription costs, payment fees, support arrangements and the effort ne
 
 Make a short launch checklist covering a normal booking, an unavailable slot, a cancellation, a payment exception where relevant, and a staff correction. Use test facilities where available and avoid creating unintended real bookings.
 
-I can help connect a suitable booking system to [your Cheltenham business website](../../services/web-design-cheltenham/) or assess a more specific requirement. [Tell James what people book today](../../#contact), who manages the diary and where the current process becomes difficult. That will help us choose a practical first phase.
+For help [adding booking to a business website](../../services/web-design-cheltenham/), [tell James what people book today](../../#contact), who manages the diary and when a place is confirmed.

@@ -13,13 +13,13 @@ order: "22"
 
 # Why Is Your Website Not Getting Enquiries? A Cheltenham Business Checklist
 
-A quiet inbox does not tell you whether your website needs more traffic, clearer content or a repaired contact form. Those are different problems. Changing colours or buying more visitors before checking the enquiry route can spend money without addressing either.
+Send a clearly labelled test enquiry from a service page your customers actually use. Check it arrives in the right inbox and that someone can reply. If the form stores submissions in a dashboard, check the record there as well.
 
-If you run a business in Cheltenham, begin with one service you genuinely want more work for. Follow the path a suitable customer would take from finding that service to contacting you. Keep notes on where the information or the process becomes uncertain.
+Once you know a message gets through, look at two other questions. Are people finding the page? Are they asking for work you want to take on? Each answer points to a different change.
 
 ## Make sure an enquiry can reach you
 
-Send a clearly labelled test message from the actual public website. Do this on a phone as well as a larger screen, and use an external email address if you can. Check the destination inbox, spam folder and any dashboard supplied by the form provider.
+Repeat the test on a phone and a larger screen, using an external email address if you can. Note the time, the confirmation on the page and where the submission appeared. If the message is missing, check the spam folder and the form provider’s dashboard.
 
 Seeing a thank-you message is not proof that the notification arrived. Equally, a missing email does not always mean the message was lost if the form service stores it elsewhere. Identify which part succeeded before changing the form.
 
@@ -72,4 +72,4 @@ Begin with defects, then information gaps, then presentation experiments. Fixing
 
 Keep a short log of the page changed, the date, the reason and the evidence you will review. Check the complete enquiry route again after every relevant change. If the page is awkward on a phone, the [mobile-friendly website guide](../mobile-friendly-website/) provides a practical test sequence.
 
-At Singularity Shift, I can help review [your existing business website](../../services/web-design-cheltenham/) and identify the next useful improvement. [Tell James what kind of enquiry you want](../../#contact), which page people currently use, and what you have noticed. That is a stronger starting point than assuming the whole website needs replacing.
+For help with [an existing website](../../services/web-design-cheltenham/), [tell James what happened to your test enquiry](../../#contact). Include the page you used and where the message appeared.

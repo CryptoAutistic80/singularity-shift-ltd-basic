@@ -1,100 +1,42 @@
 ---
 title: "Applied AI for Cheltenham Businesses: Where to Start"
-description: "A practical guide to using applied AI in Cheltenham businesses without adding confusing tools, unchecked decisions or unnecessary complexity."
+description: "Compare a clearer form, a simple integration and an AI-assisted draft. Choose a first project using one real task and a way to judge whether it helps."
 slug: "applied-ai-cheltenham"
-audience: "Individuals, founders, teams and organisations exploring practical AI adoption in Cheltenham."
+audience: "Small businesses and teams choosing whether an everyday task would benefit from AI."
 ---
 
-# Applied AI for Cheltenham Businesses: Where to Start
+Imagine a repair business receives a paragraph about a sticking door. AI could pull out the reported fault and prepare a draft question for the owner to check. A change to the enquiry form could also capture the fault and put it straight into the job list. Which would remove the most work at the desk?
 
-AI is moving quickly. It can summarise information, help people find knowledge, draft useful material, support decisions and take on parts of a repetitive workflow.
+Start with a task someone already does and the decision they have to make. A Cheltenham business can try a small improvement against its normal working day before paying for a wider change.
 
-That does not mean every business needs a chatbot, an autonomous agent or a new collection of AI tools.
+## Watch one task from beginning to end
 
-The better question is: where would a carefully designed AI capability make the work meaningfully easier, more useful or more reliable?
+Ask the person who does the work to talk through a typical example. Where does the information arrive? What do they look up? Which step makes them pause? What do they hand to the next person?
 
-For a Cheltenham business, the first step does not need to be a large transformation programme. It can be one well-chosen workflow, supported by the right data, clear boundaries and a way for people to understand what the system is doing.
+For the repair business, copying a name and phone number from a form is a different problem from reading an unstructured email and working out what question to ask next. Record the two jobs separately. A tool that writes a helpful draft will do little for someone whose main frustration is typing the same address twice.
 
-## Start with the work, not the model
+Choose one outcome you can observe. It might be fewer missing job details, less time spent finding an approved answer or fewer corrections before a reply is ready. Keep a few examples of how staff handle that task today so you have something to compare.
 
-Before choosing a model or buying a platform, map the work around the problem.
+## Choose the smallest change that fits
 
-Ask:
+If the fields and destination are known, connect them directly. For example, a form can pass a postcode, phone number and preferred appointment day into an existing job list. The business can specify exactly which value goes in each field.
 
-- What is someone trying to achieve?
-- Where do they spend time searching, copying, checking or waiting?
-- What information do they need?
-- Which decisions are routine, and which require experience or accountability?
-- What happens when the information is incomplete or the system is wrong?
+If people spend their time finding an answer everyone already agrees on, try improving the information first. Put the current guidance in one place, give it an owner and see whether staff can find it using the words customers use.
 
-This usually reveals whether AI is the right answer. Sometimes the best improvement is a clearer process, a useful integration or a better way to structure the underlying information.
+AI becomes worth a trial when inputs vary and someone can recognise a good result. It might group several descriptions of the same fault, summarise a long exchange for handover or suggest a question that would clarify a request. Let staff see the original material alongside the result.
 
-AI is most valuable when it supports a real outcome rather than existing only because it is fashionable.
+## Pick an example that reveals the limits
 
-## Three practical places to look
+Return to the hypothetical repair enquiry. The customer says the door sticks when it rains and asks whether someone can come on Monday. A useful draft could repeat those facts and ask a question the business normally needs answered before booking. A named person can check the draft against the message and confirm any appointment in the diary.
 
-### 1. Knowledge and information
+Try a different message that omits the fault or mentions two properties. A useful trial shows what happens when there is too little information for a draft. An empty field or a question for a colleague may be the right result. Add one case staff disagree about and settle what the business expects before judging the software.
 
-Teams often have useful knowledge spread across documents, inboxes, databases and people’s memories. An AI-assisted knowledge tool can help someone find, compare or summarise the right information more quickly.
+## Compare the trial with the simpler option
 
-The surrounding design matters. The system should show where an answer came from when that matters, respect permissions and make uncertainty visible. It should not quietly present an uncertain answer as a fact.
+Give staff a small set of representative examples with identifying details removed. Ask them to do the task their usual way and then review the proposed alternative. Note the time taken, corrections needed and any fact the draft introduced. Include the effort of keeping the source material current.
 
-### 2. Repetitive operational work
+Discuss what would justify keeping the change. A direct integration might remove most of the copying at a lower cost. A drafting tool might help with long messages while a person handles the short ones more quickly. Either result gives you a sensible scope for the next piece of work.
 
-AI can help with classification, drafting, triage, extraction and the handover between systems. The aim is not to remove every human step. It is to reduce low-value repetition while keeping a person involved where judgement, empathy or responsibility matter.
+If the task genuinely needs several steps and an approval point, the [supervised AI enquiry example](../ai-agents-cheltenham-businesses/) shows what that looks like. If information mostly needs to move between tools, the [custom software and integrations page](../../services/custom-software-cheltenham/) explains how that work can begin.
 
-A good workflow makes it clear what the system suggested, what a person approved and what happens when the input does not fit the expected pattern.
-
-### 3. Products that need a more capable interface
-
-AI can make a product easier to use by helping people explore information, express an intention or complete a complex task. That still requires product thinking.
-
-The feature needs a useful interaction, a clear scope, sensible failure behaviour and a reason for the person using it to trust the result. A model response on its own is not a complete product.
-
-## When AI is the wrong first move
-
-AI is not a substitute for missing foundations.
-
-If the data is inconsistent, the process is unclear, permissions are absent or nobody owns the outcome, adding a model can make the system harder to understand. It may produce a faster version of the same confusion.
-
-A simpler first move may be:
-
-- define the workflow and its states;
-- connect information that is currently isolated;
-- improve validation and permissions;
-- create a reliable source of truth; or
-- build a small internal tool that makes the work visible.
-
-Once those foundations are clearer, it becomes easier to decide whether AI adds genuine leverage.
-
-## Build the surrounding system
-
-Applied AI is more than a model call. A dependable system may need:
-
-- the right information supplied at the right time;
-- access controls and careful handling of sensitive data;
-- a usable interface around the result;
-- evaluation against examples that represent the real work;
-- human review for decisions that need accountability;
-- logging, evidence or feedback to understand what happened; and
-- a clear fallback when the system is uncertain or unavailable.
-
-This is where whole-system engineering matters. The model is one component inside a product that people must use, maintain and trust.
-
-## Make trust part of the design
-
-People should be able to understand what an AI-assisted feature is for, what it can and cannot do, and when they remain responsible for the outcome.
-
-That does not require a screen full of technical language. It requires honest boundaries, useful feedback, sensible permissions and a route to correct mistakes.
-
-For important workflows, evaluation and evidence should be designed from the beginning rather than added after something goes wrong.
-
-## A sensible first AI project
-
-A good first project is usually small enough to learn from and important enough to matter.
-
-Describe one workflow that is slow, repetitive, difficult to search or hard to hand over. Bring the current documents, tools and examples if you have them. From there, the next step might be an AI-assisted prototype, a focused integration, a better knowledge flow or a decision that AI is not yet the right answer.
-
-Singularity Shift works with individuals, founders, teams and larger organisations on web development, custom software, AI systems, mobile and desktop products, and proof-oriented infrastructure.
-
-You do not need a finished AI strategy to begin. A rough outline of the work and what is getting in the way is enough.
+[Tell James about the one task you would change and how you would recognise an improvement](../../#contact). You can describe it without sending customer messages or records.

@@ -12,7 +12,7 @@ related: "website-photography-art-direction,parallax-website-design,creative-por
 order: "3"
 ---
 
-An architecture or interior design website needs to help someone imagine working with you. The photographs establish an initial impression; the surrounding information explains your judgement, the commissions you take on and how a project begins.
+A prospective client looking at a photograph of a room needs to know what the brief was, which decisions your practice made and whether they can commission similar work. Add those details alongside the image. Mark a proposal or visualisation clearly so someone can tell which projects have been built.
 
 For a practice in Cheltenham, that means connecting visual character with a clear description of the work. Someone considering a home renovation will bring different questions from a business planning a new workplace. A useful site gives each a route into relevant projects and services.
 
@@ -72,4 +72,4 @@ Ask for the type of space, its broad location, the scope being considered and th
 
 Make it easy to reach that route from a project page, including on a phone. A visitor who has already found a relevant example should be able to ask about their own project without watching every visual sequence.
 
-For [website design in Cheltenham](../../services/web-design-cheltenham/), I can help organise your project stories, services and enquiry journey around the work you want to take on. [Send James a few representative projects](../../#contact), along with what you want the next version of your practice website to communicate.
+If you are planning a practice website, [tell James which commissions you want and share a project you have permission to show](../../#contact).

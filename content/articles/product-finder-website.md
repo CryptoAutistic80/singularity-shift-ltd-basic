@@ -14,9 +14,9 @@ order: "6"
 
 # Planning a Product Finder That Helps Customers Choose
 
-A product finder turns a few customer preferences into a useful starting recommendation. It can help when the differences between products make sense to your team but are difficult for a first-time visitor to interpret.
+In the [fictional DAYBREAK coffee demo](../../concepts/daybreak/), flavour selects one of three coffees. The brewing method changes the explanation that goes with it. A customer can see which answer determined the recommendation.
 
-The opportunity is especially clear for an independent shop or specialist business with a considered range. Imagine a Cheltenham retailer whose staff regularly ask the same two questions before suggesting a product. Those conversations can provide a much stronger starting point than adding a long quiz because other websites have one.
+For your own shop, start with two questions your staff already ask at the counter. Write down which answers change the product they suggest and which help them explain their choice.
 
 ## Collect the questions you already ask
 
@@ -30,13 +30,9 @@ Use the language customers use in conversation. Internal product categories may 
 
 ## See how DAYBREAK makes a simple recommendation
 
-The [DAYBREAK coffee concept](../../concepts/daybreak/) uses two groups of choices: flavour preference and brewing method. It is a fictional coffee brand built to demonstrate a working website experience.
+Try choosing a flavour in DAYBREAK, then switch between espresso or moka and filter or cafetière. The coffee stays the same and the explanation changes. Switch flavour to see a different coffee.
 
-The flavour selection chooses between three demonstration coffees. The brewing selection changes the explanation so that the recommendation relates to an espresso or moka routine, or to filter and cafetière brewing. Visitors can save coffees to a tasting list during their current visit.
-
-This is a small set of explicit rules. The result follows the visitor's selections and can be explained. The concept has no checkout, stock connection or customer account, and the tasting list should not be mistaken for a placed order.
-
-The useful lesson is the relationship between the question, the result and its explanation. A real shop would supply its own product knowledge and approve the recommendation rules.
+Visitors can save coffees to a tasting list for the visit. The fictional shop has no checkout. For a live finder, someone who knows the range should approve the rules and the explanation that appears with each result.
 
 ## Write the rules before designing the quiz
 

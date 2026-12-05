@@ -1,22 +1,22 @@
 ---
-title: "Website Design Examples for Cheltenham Businesses: How to Choose a Direction"
-description: "Explore three working website design examples and learn how to choose an appropriate visual direction, interaction and project scope for your business."
+title: "Three Fictional Website Design Examples for Cheltenham Businesses"
+description: "Explore three working, fictional design concepts and try the features for yourself. See how to choose a visual direction and useful interactions for your business."
 slug: "web-design-examples-cheltenham"
 audience: "Cheltenham business owners comparing website design ideas before commissioning a project."
 category: "design"
 topic: "Website examples and creative direction"
-label: "Explore design examples"
+label: "Three fictional design concepts"
 service: "websites"
 concept: "collection"
 related: "coffee-brand-website-design,architect-interior-designer-websites-cheltenham,interactive-product-websites"
 order: "1"
 ---
 
-The most useful website design example is one you can explore. Look at how it introduces a business, try its controls and follow the route to the next step. That gives you more to discuss with a developer than a screenshot and a preferred colour.
+The [Singularity Shift concept collection](../../concepts/) contains three fictional businesses you can try in a browser. Choose a coffee, open a project brief or change the finish on a lamp. Each example lets you test a different design decision.
 
-The [Singularity Shift concept collection](../../concepts/) contains three working examples: an independent coffee brand, an architecture studio and a lighting product. All three businesses are fictional. They demonstrate design and interaction choices; they are not commissioned client projects or evidence of commercial results.
+For a different kind of reference, [Selected Work](../../#work) includes Heli Bevan’s live storefront and the UK Car & Van Sales redesign demo. The dealer example shows one way to browse vehicles and enquire about them.
 
-If you are planning a website in Cheltenham, use them to identify what your own customers need to understand and do.
+When you find a feature you like, write down what it helped you do. That is a useful starting point for your own website brief.
 
 ## Three examples, three different jobs
 
@@ -77,4 +77,4 @@ Identify the first release's main action. It might be a project enquiry, a visit
 
 The guides to [coffee brand websites](../coffee-brand-website-design/) and [interactive product websites](../interactive-product-websites/) explore two of these directions in more detail.
 
-For [website design in Cheltenham](../../services/web-design-cheltenham/), I can help translate the parts you like into a coherent brief for your business. [Tell James which example caught your eye](../../#contact), what you offer and what a visitor should be able to do.
+For help [planning a business website](../../services/web-design-cheltenham/), [send James one example and the customer task it would support](../../#contact).

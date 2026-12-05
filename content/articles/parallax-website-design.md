@@ -12,11 +12,9 @@ related: "website-animation-accessibility,interactive-website-performance,brand-
 order: "5"
 ---
 
-Parallax website design can give a page a sense of depth by moving visual layers at different speeds as someone scrolls. A photograph might move behind a heading, or a foreground detail might travel faster than its background.
+Brief one scene before commissioning a whole scrolling website. Write down what someone should understand when the scene ends, what they should do next and how you will show the same thing with movement switched off. Ask to try both versions on a phone.
 
-Other effects often described as parallax work differently. An image can expand from a narrow frame, a section can remain in place while its contents change, or photographs can stack over one another. Each creates a particular rhythm. The useful question is what that rhythm helps a visitor notice or understand.
-
-For a Cheltenham business considering a more distinctive website, start with the story and the customer task. Then decide where movement belongs.
+Parallax moves layers at different speeds as a visitor scrolls. It can reveal how a space fits together or draw attention to a product detail. If the still picture and caption already answer the customer's question, you can spend the effort elsewhere.
 
 ## Give the effect one clear job
 
@@ -28,9 +26,7 @@ Keep practical information easy to reach. Someone returning for opening hours, a
 
 ## Look at a working sequence
 
-The [interactive design collection](../../concepts/) gives you several directions to explore. In [FIELD / FORM](../../concepts/field-form/), the oversized masthead separates as a narrow photographic frame opens across the screen. Later, three photographic sheets slide and settle over one another.
-
-These are different techniques serving a shared theme: changing how a visitor sees a space. The opening uses scale and framing; the later sequence gives light, nature and quiet their own moment.
+In [FIELD / FORM](../../concepts/field-form/), a narrow photographic frame opens across the screen and reveals more of an architectural view. Try the same scene with motion reduced. Can you still see the part of the building the sequence was intended to reveal?
 
 The studio and briefs are fictional, and the real photographs are credited references. The concept demonstrates a design direction rather than a reported client result. A commercial site would need its own content, a suitable level of movement and review against the tasks its visitors actually need to complete.
 
@@ -70,4 +66,4 @@ A useful first brief names the audience, the message, the source material and th
 
 Review whether someone can explain the offer, reach relevant details and make an enquiry. Visual interest earns its place when those tasks remain clear.
 
-For [website design and development in Cheltenham](../../services/web-design-cheltenham/), [send James the idea you want to communicate](../../#contact) and a few examples of movement you like. We can identify a focused effect and judge it against the needs of the whole page.
+[Tell James what you want one scene to explain](../../#contact) and which picture, drawing or product you could use to test it.

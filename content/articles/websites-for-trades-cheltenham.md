@@ -13,9 +13,9 @@ order: "30"
 
 # Websites for Trades in Cheltenham: Turn Enquiries into Useful Quote Requests
 
-A trades website has a practical job: help someone with a real problem decide whether you are the right person to contact. An attractive gallery is useful, but it cannot explain whether you take on small repairs, cover their postcode or need to inspect the job before providing a price.
+A useful quote request tells you what the job is, whether the postcode is in your working area and how to reach the customer. Ask for preferred dates and make photos optional when they would help you decide whether to visit.
 
-For a tradesperson serving Cheltenham, better enquiries can matter as much as more enquiries. A useful site gives customers enough information to approach you with a suitable job, while keeping the form manageable for someone using a phone in a hurry.
+A visitor in a hurry should be able to check the work you take on from their phone. Once they send a request, tell them how you will arrange the next step. Only describe a visit as confirmed once someone has agreed the appointment.
 
 ## Describe the jobs you actually want
 

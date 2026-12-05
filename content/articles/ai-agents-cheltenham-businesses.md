@@ -1,109 +1,48 @@
 ---
-title: "AI Agents for Cheltenham Businesses: Where They Actually Help in 2026"
-description: "AI agents are moving beyond chatbots. Learn where they can help a Cheltenham business, what needs human review, and how to start without unnecessary risk."
+title: "How to Test an AI Agent on Customer Enquiries"
+description: "Walk through a small business enquiry from the first email to a checked draft. Decide what an AI agent can look up and which decisions stay with your team."
 slug: "ai-agents-cheltenham-businesses"
-audience: "Cheltenham businesses, founders and teams considering AI automation, intelligent workflows or AI agents."
+audience: "Small businesses considering a pilot for staff who handle customer enquiries."
 ---
 
-# AI Agents for Cheltenham Businesses: Where They Actually Help in 2026
+Give an AI agent one job to try first. Ask it to turn a customer enquiry into a draft reply, with the facts it used beside the draft. A member of staff can then check whether the preparation saves time and whether they would send the result.
 
-AI agents are everywhere at the moment. But a helpful answer in a chat window is not the same thing as a dependable business workflow.
+An agent can carry out several steps, such as reading a message, looking up a detail and drafting a follow-up. If every enquiry already arrives in the same form and goes to the same person, an ordinary integration may do all you need. The [guide to choosing a first AI project](../applied-ai-cheltenham/) covers that earlier decision.
 
-The useful version of an AI agent can take a defined task, use approved information and tools, prepare work across several steps, and hand the result to a person for review. That might mean turning an enquiry into a structured brief, finding the right information across internal documents, preparing a customer response, or helping a team move a routine process forward.
+## Give it one enquiry and a small set of facts
 
-The current shift is from asking AI questions to giving it carefully bounded work. Recent research describes businesses connecting AI agents to the context, tools, permissions and review steps needed to complete valuable tasks. [OpenAI](https://openai.com/index/how-enterprises-put-ai-to-work/)
+Imagine a picture framer in Cheltenham receives this message. It is an illustrative example.
 
-For a business in Cheltenham, the question is not “should we have an AI agent?” It is: which piece of work would become meaningfully easier, faster or more reliable with AI involved?
+> Could you frame a 40 by 50 cm print in oak for collection on Friday?
 
-## The opportunity is real—but most businesses are still at the early stage
+The business has a current service sheet that lists oak as a finish. The frame maker keeps stock, prices and collection slots separately. For this trial the agent can read the customer's message and the approved service sheet, and write a draft in a review queue. Staff keep control of the diary, quotes and outgoing mail.
 
-In the UK, 41% of businesses that handle digitised data reported using AI technologies in 2025–26. But only 21% of businesses already using AI said those tools were integrated into their existing systems. [UK Business Data Survey 2026](https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026)
+A short brief for the agent could read “Record the size, finish and requested collection date. Look up whether we offer the finish. Flag any details a colleague needs to confirm before replying.”
 
-That gap matters.
+## Follow the message through to a draft
 
-Many teams are already using AI to research, summarise, draft and explore ideas. The harder next step is making it useful within the actual business: its data, its processes, its permissions and its customer relationships.
+First, the agent extracts three details from the enquiry. It records the print size, oak as the requested finish, and Friday as the customer's preferred collection day. The original message stays beside those details so that a reviewer can spot a misread measurement or date.
 
-That is where a well-designed AI workflow earns its place.
+Next, the agent looks up oak in the service sheet. It records the relevant wording and where it came from. That gives the reviewer evidence for a narrow statement about the range. Someone still needs to check whether material is available for this particular job.
 
-## Where AI agents can genuinely help
+The agent could prepare this reply.
 
-### 1. Turning scattered information into useful answers
+> Thanks for asking about an oak frame for your 40 by 50 cm print. We offer an oak finish. I’ll check availability, price and whether Friday collection is possible, then get back to you.
 
-Useful business knowledge often lives across documents, emails, spreadsheets, customer records and the memory of the person who has been there longest.
+Alongside the draft, the reviewer sees the unresolved questions. They can check the stock and diary, edit the message or start again. Only a staff member decides what the customer receives.
 
-An AI-assisted knowledge workflow can help someone find the relevant material, compare it and prepare a useful answer. It can save time without pretending that every answer is certain.
+## Decide where the workflow should pause
 
-The important design questions are:
+What if the customer asks for walnut and the sheet only lists oak? Give the reviewer the request and the missing fact. What if two sheets disagree? Show the conflicting passages and ask the person responsible for the range to resolve them.
 
-- What information is the agent allowed to access?
-- Can people see where an answer came from?
-- What happens when the information is incomplete?
-- Who checks the result before it is acted on?
+Try a change of mind too. A second email might say that the print is 50 by 70 cm. The reviewer needs the latest message before approving a reply. A draft awaiting review should be marked for another look when the enquiry changes. This is an ordinary inbox situation and worth testing from the start.
 
-### 2. Helping with repetitive operational work
+## Test it against the way staff already work
 
-AI agents can support routine work such as triage, classification, information extraction, drafting and preparing handovers between systems.
+Use a small set of redacted past enquiries or write representative examples. Include a routine request, a missing measurement, a finish outside the range, conflicting information and a customer changing their mind. Have staff record what a good draft would include before comparing outputs.
 
-For example, an agent might:
+For each enquiry, note whether the facts match the message, the source supports the reply, and the reviewer caught every commitment that needed approval. Compare time spent drafting by hand with time spent checking and correcting. A fast first draft can still leave more work at the desk.
 
-- turn incoming enquiries into structured project notes;
-- identify missing information before a human responds;
-- prepare a first draft from approved source material;
-- summarise a case or customer history for the next person involved; or
-- route work to the right place with the right context.
+Agree a reason to stop the pilot. An invented price or promised collection date deserves investigation before the next batch. If the same fact is repeatedly missing, updating the service sheet may help more than changing the agent.
 
-The goal is not to automate every interaction. It is to remove repetitive work while keeping people involved where judgement, empathy or accountability matter.
-
-### 3. Making a product easier to use
-
-An AI feature can also improve the product your customers or team already use.
-
-That might mean helping someone search a complex knowledge base, describe what they need in plain language, understand a large set of records, or complete a difficult task without learning a complicated interface first.
-
-But the model is only one part of the product. The surrounding experience still needs clear boundaries, useful feedback, sensible failure handling and a reason for people to trust it.
-
-## When an AI agent is not the right first move
-
-AI is not a substitute for an unclear process.
-
-If the current workflow is confusing, the data is unreliable or nobody owns the decision being made, an agent can simply create a faster version of the same confusion.
-
-A better first move may be to:
-
-- clarify the workflow;
-- connect systems that hold related information;
-- improve permissions and data quality;
-- create a reliable source of truth; or
-- build a focused internal tool before adding AI.
-
-The Office for National Statistics found that AI adoption in UK businesses is growing, but its depth remains relatively shallow for many organisations. [ONS: Artificial intelligence in UK businesses](https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026) That is not a reason to wait. It is a reason to choose the first use case carefully.
-
-## Four things a dependable AI workflow needs
-
-A useful AI agent is not just a prompt connected to an API.
-
-It needs:
-
-1. **A clear job**
-   The agent should support a specific outcome, not vaguely “make the business more efficient”.
-
-2. **The right context**
-   It needs approved information, relevant tools and clear permissions.
-
-3. **Human review where it matters**
-   A person should remain responsible for consequential decisions, customer commitments, payments or sensitive information.
-
-4. **A way to evaluate and improve it**
-   You need to know what the system did, where it failed and whether it is actually helping.
-
-This is why applied AI is a software-engineering problem as much as a model-selection problem.
-
-## A sensible first AI project
-
-Start with one workflow that is repetitive, slow to search, difficult to hand over or frustratingly dependent on one person.
-
-Describe what happens today, what information is involved, where mistakes occur and what a good outcome looks like. The first result may be an AI-assisted prototype, a knowledge tool, a focused integration, or a decision that a simpler system change should come first.
-
-Singularity Shift helps individuals, founders, teams and larger organisations turn AI opportunities into dependable web, mobile, desktop and custom software systems.
-
-You do not need a finished AI strategy to start. A rough outline of the work and what is getting in the way is enough.
+To scope a similar trial, [tell James which enquiry takes the longest to prepare and who approves the reply](../../#contact). A made-up example is enough to start.

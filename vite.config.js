@@ -1,5 +1,5 @@
-import { existsSync, readdirSync } from "node:fs";
-import { resolve } from "node:path";
+import { copyFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
+import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
 
@@ -53,6 +53,27 @@ if (existsSync(appsDir)) {
 }
 
 export default defineConfig({
+  plugins: [{
+    name: "preserve-public-files",
+    apply: "build",
+    writeBundle(options) {
+      const output = resolve(rootDir, options.dir ?? "dist");
+      // Keep public metadata, sharing images and linked font licences at their original URLs.
+      const files = [
+        "app-ads.txt", "robots.txt", "sitemap.xml", "sitemap.txt", "CNAME", ".nojekyll",
+        "assets/studio/studio-share.jpg", "assets/studio/guides-share.jpg",
+        "assets/studio/heli.jpg", "assets/plyapp-site-preview.jpg",
+        "concepts/assets/collection-preview.png", "concepts/assets/daybreak-preview.png",
+        "concepts/assets/field-preview.png", "concepts/assets/luma-preview.png",
+        "concepts/daybreak/assets/bricolage-OFL.txt", "concepts/daybreak/assets/dm-sans-OFL.txt",
+      ];
+      for (const file of files) {
+        const destination = resolve(output, file);
+        mkdirSync(dirname(destination), { recursive: true });
+        copyFileSync(resolve(rootDir, file), destination);
+      }
+    },
+  }],
   server: {
     host: "0.0.0.0",
     allowedHosts: ["terminal.local"],

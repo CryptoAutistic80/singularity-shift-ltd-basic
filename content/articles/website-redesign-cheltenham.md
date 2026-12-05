@@ -13,11 +13,19 @@ order: "15"
 
 # Website Redesign in Cheltenham: What to Keep, Fix or Rebuild
 
-A website can feel tired for several different reasons. The design may no longer reflect the business, the content may be out of date, or customers may struggle to complete a simple task. Those problems do not always require the same solution.
+List the first three things you would change about your current site and give each a reason. An out-of-date service description, a difficult vehicle search and an unmaintainable booking system call for different amounts of work. Check what already works before you budget for a replacement.
 
-Before commissioning a website redesign in Cheltenham, identify what is failing and what is already useful. That makes it easier to decide whether you need focused improvements, a substantial redesign or a new build.
+## Choose between improvement, redesign and rebuild
 
-The aim is to give customers a clearer route to the right information and action, while preserving the things your business still relies on.
+A focused improvement is useful when the underlying site is manageable and the problems are limited. Examples include correcting navigation, rewriting a key page or repairing an enquiry form.
+
+A redesign changes the presentation and often the content structure while retaining parts of the existing setup. It may suit a business whose offer has matured but whose website is still maintainable.
+
+A rebuild becomes more relevant when the current system makes necessary changes difficult, lacks required capabilities or cannot be maintained sensibly. Ask the developer to explain that assessment in terms you can verify. A preference for a different tool is not, by itself, a complete business case.
+
+The [website cost guide](../website-cost-cheltenham/) can help you compare the work involved in each option.
+
+The [UK Car & Van Sales redesign demo in Selected Work](../../#work) illustrates a change to presentation and navigation. Try moving from browsing vehicles to reading the details you would need before an enquiry. The example shows the design choices in a demo.
 
 ## Describe the problem in observable terms
 
@@ -51,16 +59,6 @@ Review the main service pages using four questions: what is offered, who is it f
 Then inspect the presentation. Is the main action visible? Does the phone layout maintain the meaning and order of the content? Are sections labelled clearly enough to scan?
 
 This distinction helps direct the budget. Some sites need better copy and a handful of layout changes. Others need a more substantial change to the way content is organised.
-
-## Choose between improvement, redesign and rebuild
-
-A focused improvement is useful when the underlying site is manageable and the problems are limited. Examples include correcting navigation, rewriting a key page or repairing an enquiry form.
-
-A redesign changes the presentation and often the content structure while retaining parts of the existing setup. It may suit a business whose offer has matured but whose website is still maintainable.
-
-A rebuild becomes more relevant when the current system makes necessary changes difficult, lacks required capabilities or cannot be maintained sensibly. Ask the developer to explain that assessment in terms you can verify. A preference for a different tool is not, by itself, a complete business case.
-
-The [website cost guide](../website-cost-cheltenham/) can help you compare the work involved in each option.
 
 ## An illustrative triage exercise
 

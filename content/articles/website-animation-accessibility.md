@@ -12,9 +12,15 @@ related: "parallax-website-design,mobile-friendly-website,interactive-website-pe
 order: "8"
 ---
 
-An animated website should let people understand the offer and complete their task at a pace they can control. That means planning the experience for visitors who enjoy movement, people who need less of it and those navigating without a mouse.
+Start an animation brief with three things you can try in the preview. They give the designer a concrete description of what a visitor should be able to do with a keyboard, with reduced motion and when something moves on its own.
 
-The brief needs to describe what remains available when movement changes or stops. This makes accessibility part of the design and acceptance process from the beginning. For a Cheltenham business commissioning a distinctive site, it also gives you concrete questions to ask when reviewing a demonstration.
+## Three checks to copy into your brief
+
+- Use the **keyboard** to reach the main content and operate its controls. Check that you can see where focus is.
+- Turn on **reduced motion** in the device settings and repeat the task. Check that the text, pictures and controls you needed are still there.
+- Find the **pause control** if a carousel or background sequence keeps moving while you read. Check that you can carry on with it stopped.
+
+Try these checks on one task, such as choosing a product finish. The detailed guidance below explains which criteria apply to different kinds of motion.
 
 ## Make a short inventory of movement
 

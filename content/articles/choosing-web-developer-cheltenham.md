@@ -13,7 +13,7 @@ order: "10"
 
 # How to Choose a Web Developer in Cheltenham
 
-Finding someone who can build a website is different from finding someone who understands what your website needs to do. If you are choosing a web developer in Cheltenham, the useful comparison is how each person would help your customers, handle the work and leave you able to run the site afterwards.
+When you compare web developers, ask who writes the content, what you receive at handover and what support costs afterwards. Then open one example on your phone. Can you find the business’s service, see a relevant piece of work and make an enquiry?
 
 You do not need to judge a developer's programming skills from a conversation. You can ask for clear explanations, relevant evidence and a proposal that makes the responsibilities visible. Those are things a business owner can assess without a technical background.
 
@@ -80,4 +80,4 @@ At Singularity Shift, you work directly with James Walford. You can read about [
 
 Ask for the scope, price basis, payment stages and handover arrangements in writing. Confirm access to your domain and hosting, and clarify what happens if either side needs to pause. See the [ownership and handover guide](../website-ownership-handover/) for practical questions.
 
-If you want to discuss your shortlist of requirements, [send James a rough outline](../../#contact). A useful starting point is your current site, the customers you want to reach and the decision you are finding difficult.
+[Send James your current site and the part of the brief you want to clarify](../../#contact). That could be who writes the copy, how you will review the build or who looks after it afterwards.

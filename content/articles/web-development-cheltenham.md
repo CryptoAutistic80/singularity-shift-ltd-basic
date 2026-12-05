@@ -1,17 +1,15 @@
 ---
-title: "Web Development in Cheltenham: Do You Need a Website, a Web App or Bespoke Software?"
-description: "A practical guide to choosing between a website, web application and bespoke software when you need web development in Cheltenham."
+title: "Choosing a Website or Web App for a Cheltenham Business"
+description: "Decide what visitors need to do and whether an existing website, booking tool or bespoke web app can support that task for your Cheltenham business."
 slug: "web-development-cheltenham"
 audience: "Individuals, founders, teams and organisations looking for practical web development support in Cheltenham."
 ---
 
-# Web Development in Cheltenham: Do You Need a Website, a Web App or Bespoke Software?
+# Choosing a Website or Web App for a Cheltenham Business
 
-Searching for web development is often the easy part. The harder question is what you actually need built.
+Start with two decisions. First, what does a visitor need to do? Someone checking your services and opening hours may need a straightforward website. Someone changing a booking or following an approval needs a way to complete that task.
 
-Some problems need a clear, trustworthy website. Others need a web application that lets people do something: book, buy, manage an account, share information or complete a workflow. Some need bespoke software because the work behind the scenes has become too awkward for spreadsheets, disconnected tools and manual handovers.
-
-Those are different jobs. Treating them as the same one can lead to an expensive website that does not solve the operational problem, or an over-engineered application when a simpler first step would do more good.
+Second, can a tool you already use do the job? Your website could link to an existing booking system, integrate a customer portal or host a web app built specifically for your process. A web app can be bespoke. You can make the choice about custom development once you understand the work.
 
 ## Start with the outcome, not the technology
 
@@ -60,6 +58,8 @@ The useful question is not “do I need an app?” It is “what should someone 
 
 If the answer involves repeated decisions, shared data or a process that currently lives across email, documents and spreadsheets, an application may be the sensible next move.
 
+If a shared task does need an application, the [web app scoping guide](../web-app-developer-cheltenham/) walks through one approval, the people involved and the checks for a useful first version.
+
 ## When bespoke software earns its place
 
 Bespoke software becomes worthwhile when an off-the-shelf tool forces the business to work around it instead of supporting how the work actually happens.
@@ -84,4 +84,4 @@ You do not need a finished brief to begin. A rough outline of the outcome, the o
 
 ## Ready to make the next step clearer?
 
-If you have a website that is not pulling its weight, a product idea that needs shaping or a process that has outgrown the tools around it, describe the problem. The first useful decision is usually more valuable than a long list of features.
+[Tell James the one task a customer or colleague needs to complete](../../#contact), how they do it today and where they get stuck. Those details are enough to discuss a website change, an integration or a small first version of a web app.

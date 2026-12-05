@@ -14,9 +14,9 @@ order: "4"
 
 # Interactive Product Websites: When Is 3D Worth It?
 
-An interactive product website can give visitors something a photograph cannot: control over the view. They can turn an object, compare a finish, or see how separate parts fit together. That becomes useful when the interaction answers a question someone needs to resolve before enquiring or buying.
+Start with the question someone asks before buying. If they need to look under a lamp shade or see how a hinge moves, letting them turn the object could help. If they want to judge the grain of the wood, a close-up photograph may give them a better answer.
 
-For a Cheltenham maker, independent retailer or product business, the starting point is the product and its customers. A beautifully executed 3D scene can be a strong choice. So can a thoughtful set of photographs. Decide what people need to understand before deciding how the page should move.
+Ask a customer to try the simplest view you can make. What can they tell from the image, and what do they still want to see? That gives you a brief for a 3D model if one is worth making.
 
 ## Start with the question the product creates
 
@@ -74,4 +74,4 @@ Judge the prototype by asking someone to explain the product, find a specificati
 
 If visitors need to build an order from their choices, read the [product configurator planning guide](../product-configurator-planning/). That work includes rules and business processes beyond the visual model.
 
-James builds [websites and interactive experiences in Cheltenham](../../services/web-design-cheltenham/). [Send a product link, a few images and the question customers keep asking](../../#contact) to discuss whether photography, a focused interaction or a fuller 3D presentation would suit your business.
+[Send James a product link and the question customers keep asking about it](../../#contact). That gives you a starting point for choosing between photography and an interactive view.
