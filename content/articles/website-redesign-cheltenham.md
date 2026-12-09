@@ -25,7 +25,7 @@ A rebuild becomes more relevant when the current system makes necessary changes 
 
 The [website cost guide](../website-cost-cheltenham/) can help you compare the work involved in each option.
 
-The [UK Car & Van Sales redesign demo in Selected Work](../../#work) illustrates a change to presentation and navigation. Try moving from browsing vehicles to reading the details you would need before an enquiry. The example shows the design choices in a demo.
+Open [UK Car & Van Sales](https://ukcarandvansales.co.uk/), the Winchcombe dealership featured in our [Selected Work](../../#work). Starting from a vehicle listing, count how many taps it takes to find the number for a viewing. Try the same test for the main enquiry on your own site.
 
 ## Describe the problem in observable terms
 

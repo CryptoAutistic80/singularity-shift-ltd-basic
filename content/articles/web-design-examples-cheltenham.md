@@ -14,7 +14,7 @@ order: "1"
 
 The [Singularity Shift concept collection](../../concepts/) contains three fictional businesses you can try in a browser. Choose a coffee, open a project brief or change the finish on a lamp. Each example lets you test a different design decision.
 
-For a different kind of reference, [Selected Work](../../#work) includes Heli Bevan’s live storefront and the UK Car & Van Sales redesign demo. The dealer example shows one way to browse vehicles and enquire about them.
+Our [Selected Work](../../#work) includes Heli Bevan’s shop and [UK Car & Van Sales](https://ukcarandvansales.co.uk/). Follow an artwork through to checkout on Heli’s site, then see how the dealership helps a buyer go from browsing vehicles to arranging a viewing.
 
 When you find a feature you like, write down what it helped you do. That is a useful starting point for your own website brief.
 
