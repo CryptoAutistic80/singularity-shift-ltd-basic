@@ -120,6 +120,7 @@ const appDirectories = (await readdir(resolve(root, "apps"), { withFileTypes: tr
   .filter((entry) => entry.isDirectory()).map((entry) => entry.name).sort();
 assert(appDirectories.join("\n") === apps.map(({ slug }) => slug).join("\n"), "Generated app inventory contains stale or missing pages");
 
+const webpFiles = new Set();
 const pageCache = new Map();
 const getPage = async (file) => {
   if (!pageCache.has(file)) pageCache.set(file, await readFile(resolve(root, file), "utf8"));
@@ -141,6 +142,7 @@ async function checkInternalLinks(file, directory = "") {
         target += (target.endsWith("/") || !target ? "" : "/") + "index.html";
         assert((await stat(resolve(root, target))).isFile(), `${page}: missing directory index ${href}`);
       }
+      if (target.endsWith(".webp")) webpFiles.add(target);
       if (url.hash) {
         const targetHtml = await getPage(target);
         const anchor = decodeURIComponent(url.hash.slice(1));
@@ -168,6 +170,18 @@ for (const file of files) {
   }
   checkedLinks += await checkInternalLinks(file);
   builtLinks += await checkInternalLinks(file, "dist/");
+}
+// An existing file can still contain an unfinished RIFF header or a truncated chunk.
+for (const file of webpFiles) {
+  const data = await readFile(resolve(root, file));
+  const validHeader = data.length >= 20 && data.toString("ascii", 0, 4) === "RIFF" &&
+    data.toString("ascii", 8, 12) === "WEBP" && data.readUInt32LE(4) === data.length - 8;
+  let offset = 12;
+  while (offset + 8 <= data.length) {
+    const size = data.readUInt32LE(offset + 4);
+    offset += 8 + size + (size % 2);
+  }
+  assert(validHeader && offset === data.length, file + ": invalid WebP container or chunk length");
 }
 for (const image of socialImages) {
   try {
