@@ -1,5 +1,8 @@
 ---
 title: "Hiring a Web App Developer in Cheltenham: Scope the First Useful Version"
+searchTitle: "Hiring a Web App Developer in Cheltenham | First Steps"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Need a web app developer in Cheltenham? Learn to scope accounts, workflows, permissions and integrations before building a customer portal or business tool."
 slug: "web-app-developer-cheltenham"
 audience: "Cheltenham founders and teams planning a browser-based tool or customer portal."

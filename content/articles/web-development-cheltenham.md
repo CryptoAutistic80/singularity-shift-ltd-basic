@@ -1,5 +1,9 @@
 ---
 title: "Choosing a Website or Web App for a Cheltenham Business"
+searchTitle: "Website or Web App? A Guide for Cheltenham Businesses"
+published: "2026-08-21"
+updated: "2026-12-12"
+project: "plyapp"
 description: "Decide what visitors need to do and whether an existing website, booking tool or bespoke web app can support that task for your Cheltenham business."
 slug: "web-development-cheltenham"
 audience: "Individuals, founders, teams and organisations looking for practical web development support in Cheltenham."

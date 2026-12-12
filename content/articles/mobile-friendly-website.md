@@ -1,5 +1,8 @@
 ---
 title: "Is Your Website Easy to Use on a Phone? A Cheltenham Business Guide"
+searchTitle: "How to Test Your Business Website on a Phone"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Check your business website on a phone: menus, text, images, forms and booking journeys. A practical mobile usability guide for Cheltenham business owners."
 slug: "mobile-friendly-website"
 audience: "Cheltenham business owners checking the usability of their existing website."

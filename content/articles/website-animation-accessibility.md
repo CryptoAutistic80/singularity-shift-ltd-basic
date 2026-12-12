@@ -1,5 +1,7 @@
 ---
 title: "Accessible Website Animation: What to Put in Your Brief"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Brief website motion with reduced-motion layouts, useful controls and keyboard access. A practical guide to reviewing animation without hiding essential content."
 slug: "website-animation-accessibility"
 audience: "Business owners, designers and project leads commissioning websites with animation or interactive visual effects."

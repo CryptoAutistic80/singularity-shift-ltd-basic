@@ -1,5 +1,8 @@
 ---
 title: "Restaurant and Cafe Websites in Cheltenham: Help Guests Plan a Visit"
+searchTitle: "Cheltenham Restaurant and Café Websites | Menus and Booking"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "A practical guide to restaurant and cafe websites in Cheltenham, covering readable menus, opening hours, booking routes and the details guests need."
 slug: "restaurant-cafe-websites-cheltenham"
 audience: "Independent restaurant, cafe and food venue owners in Cheltenham."

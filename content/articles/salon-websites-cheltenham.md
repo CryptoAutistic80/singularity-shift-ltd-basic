@@ -1,5 +1,8 @@
 ---
 title: "Salon Websites in Cheltenham: Make Choosing and Booking an Appointment Easier"
+searchTitle: "Salon Websites in Cheltenham | Choosing and Booking a Service"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "A guide to salon websites in Cheltenham, covering service choices, appointment lengths, booking rules and clear information for first-time customers."
 slug: "salon-websites-cheltenham"
 audience: "Hair salon, barber and non-medical beauty business owners in Cheltenham."

@@ -1,5 +1,8 @@
 ---
 title: "Why Is Your Website Not Getting Enquiries? A Cheltenham Business Checklist"
+searchTitle: "Why Is My Website Not Getting Enquiries? A Checklist"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Work out whether low website enquiries come from visibility, unclear content or a broken contact route, with practical checks for Cheltenham businesses."
 slug: "website-not-getting-enquiries"
 audience: "Cheltenham business owners receiving fewer useful website enquiries than expected."

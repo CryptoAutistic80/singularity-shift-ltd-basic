@@ -1,5 +1,8 @@
 ---
 title: "Consultant Websites in Cheltenham: Explain Your Work and Attract Better Enquiries"
+searchTitle: "Consultant Websites in Cheltenham | Attract Relevant Enquiries"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Plan a consultant website in Cheltenham that explains your expertise, shows credible evidence and helps potential clients make a useful first enquiry."
 slug: "consultant-websites-cheltenham"
 audience: "Independent consultants and professional service businesses based in Cheltenham."

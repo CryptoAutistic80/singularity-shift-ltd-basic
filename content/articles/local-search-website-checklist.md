@@ -1,5 +1,7 @@
 ---
 title: "A Local Search Website Checklist for Cheltenham Businesses"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "A practical Cheltenham local search checklist covering useful service pages, Google Business Profile, indexing checks and honest ways to measure progress."
 slug: "local-search-website-checklist"
 audience: "Cheltenham businesses improving how customers find and assess them online."

@@ -1,5 +1,7 @@
 ---
 title: "Applied AI for Cheltenham Businesses: Where to Start"
+published: "2026-08-21"
+updated: "2026-12-05"
 description: "Compare a clearer form, a simple integration and an AI-assisted draft. Choose a first project using one real task and a way to judge whether it helps."
 slug: "applied-ai-cheltenham"
 audience: "Small businesses and teams choosing whether an everyday task would benefit from AI."

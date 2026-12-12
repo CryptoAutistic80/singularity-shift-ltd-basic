@@ -1,5 +1,8 @@
 ---
 title: "When Spreadsheets Start Getting in the Way: A Practical Guide for Growing Businesses"
+searchTitle: "When to Replace a Spreadsheet with Business Software"
+published: "2026-08-21"
+updated: "2026-12-05"
 description: "How to recognise when spreadsheets and disconnected tools are creating operational risk, and how to choose the right next step."
 slug: "when-spreadsheets-hold-you-back"
 audience: "Small businesses and teams managing important work through spreadsheets, email and disconnected tools."

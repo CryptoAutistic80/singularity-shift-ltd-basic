@@ -6,6 +6,9 @@ Markdown in this directory is the source of truth for the static `/articles/` li
 
 Every guide needs double-quoted front matter: `title`, `description`, `slug`, `audience`, `category`, `topic`, `label`, `service`, `related`, and `order`. The filename must match `slug.md`. The five original guides retain presentation metadata in the generator for compatibility.
 
+- Optional `searchTitle` sets the complete title for search and social previews. Without it, the template appends the studio name to `title`. The heading, article headline and breadcrumbs keep the full `title`.
+- Use `published` for the verified first publication date and `updated` for the latest meaningful editorial revision, both in YYYY-MM-DD format. Omit unknown dates. Do not refresh dates merely because the site was rebuilt. The template uses these fields for visible dates, structured data and the sitemap.
+- Optional `project` selects a relevant live example (`dealership`, `heli` or `plyapp`). Use either a project or a fictional concept. Only images shown in the article are used in its Article schema.
 - The hub shows the `planning`, `improve`, `functionality`, `business-types`, `software` and `design` categories in that order.
 - Set `service` to `websites` or `software` to show the corresponding link alongside related reading.
 - Related: two or three distinct, existing article slugs separated by commas.

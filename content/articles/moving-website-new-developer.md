@@ -1,6 +1,9 @@
 ---
 title: "Moving Your Website to a New Developer: A Practical Checklist"
-description: "Move your website to a new developer with a clear plan for domain access, hosting, email, content and launch checks, for Cheltenham businesses and beyond."
+searchTitle: "Move Your Website to a New Developer | Handover Checklist"
+published: "2026-10-05"
+updated: "2026-12-12"
+description: "Use this website handover checklist to confirm who controls your domain, protect business email and test the new setup before you cancel hosting."
 slug: "moving-website-new-developer"
 audience: "Business owners changing website suppliers or taking back practical control of an existing site."
 category: "planning"
@@ -13,9 +16,13 @@ order: "16"
 
 # Moving Your Website to a New Developer: A Practical Checklist
 
-Before moving a website to a new developer, find out who controls the domain, hosting and business email. They may sit with three different providers. List what customers and staff must still be able to do on the day of the move, including sending an enquiry and receiving the email.
+You can often move your website to a new developer and keep your current hosting. Ask the new developer to review the existing site before you cancel anything.
 
-This is a practical planning checklist, not advice about interpreting or ending a contract.
+1. **Check who has access.** Confirm who manages the domain, hosting and business email. These may be three different providers.
+2. **Protect the current setup.** Get a working backup and record the settings that keep email running.
+3. **Test the handover.** If you need new hosting, test a copy of the site there first. After the switch, send a test enquiry and reply to it from your business inbox. Keep the old hosting available until those checks pass and you have a recovery plan.
+
+If you’re also planning changes, compare [the options for improving an existing website](../../services/web-design-cheltenham/#website-options). Check notice periods and handover terms with your current supplier before setting a date.
 
 ## Clarify what is actually moving
 

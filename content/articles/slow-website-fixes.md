@@ -1,5 +1,8 @@
 ---
 title: "Slow Website? A Practical Troubleshooting Guide for Cheltenham Businesses"
+searchTitle: "Why Is My Website Slow? Checks and Fixes for Businesses"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Find what makes your business website slow, read speed reports sensibly and brief a Cheltenham developer on focused fixes before paying for a rebuild."
 slug: "slow-website-fixes"
 audience: "Cheltenham business owners whose websites feel slow or unreliable."

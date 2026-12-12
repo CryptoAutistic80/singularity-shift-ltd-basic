@@ -62,7 +62,7 @@ export default defineConfig({
       const files = [
         "app-ads.txt", "robots.txt", "sitemap.xml", "sitemap.txt", "CNAME", ".nojekyll",
         "assets/studio/studio-share.jpg", "assets/studio/guides-share.jpg",
-        "assets/studio/heli.jpg", "assets/plyapp-site-preview.jpg",
+        "assets/studio/heli.jpg", "assets/studio/dealer.webp", "assets/plyapp-site-preview.jpg",
         "concepts/assets/collection-preview.png", "concepts/assets/daybreak-preview.png",
         "concepts/assets/field-preview.png", "concepts/assets/luma-preview.png",
         "concepts/daybreak/assets/bricolage-OFL.txt", "concepts/daybreak/assets/dm-sans-OFL.txt",

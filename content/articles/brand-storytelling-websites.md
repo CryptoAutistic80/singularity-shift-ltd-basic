@@ -1,5 +1,8 @@
 ---
 title: "Brand Storytelling Websites: Turn a Point of View into a Useful Journey"
+searchTitle: "Brand Storytelling | Planning a Website Around Your Story"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Shape a brand website around a clear idea, credible material and purposeful interaction. See how the fictional DAYBREAK concept tells its coffee story."
 slug: "brand-storytelling-websites"
 audience: "Business owners and brand teams planning an expressive website with a clear story."

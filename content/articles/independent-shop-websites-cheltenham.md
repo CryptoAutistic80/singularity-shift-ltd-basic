@@ -1,5 +1,8 @@
 ---
 title: "Independent Shop Websites in Cheltenham: Browse, Check Stock or Buy Online?"
+searchTitle: "Cheltenham Shop Websites | Stock Enquiries or Online Sales?"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Choose the right website for an independent Cheltenham shop, from product discovery and stock enquiries to click and collect and online purchases."
 slug: "independent-shop-websites-cheltenham"
 audience: "Independent retailers and shop owners in Cheltenham."

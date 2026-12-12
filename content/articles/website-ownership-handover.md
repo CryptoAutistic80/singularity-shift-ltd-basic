@@ -1,5 +1,8 @@
 ---
 title: "Website Ownership and Handover: What Your Business Should Receive"
+searchTitle: "Website Ownership | What to Ask for at Handover"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Know what to request at website handover: domain and hosting access, content, source files, renewal details and clear responsibilities after your launch."
 slug: "website-ownership-handover"
 audience: "Business owners commissioning a website or reviewing control of an existing one."

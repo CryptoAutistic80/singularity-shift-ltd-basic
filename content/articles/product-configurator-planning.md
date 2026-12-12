@@ -1,5 +1,7 @@
 ---
 title: "How to Plan a Product Configurator for Your Website"
+published: "2026-10-05"
+updated: "2026-12-12"
 description: "Plan the rules behind a product configurator: valid options, prices, availability, saved choices and a clear handoff into an enquiry or order."
 slug: "product-configurator-planning"
 audience: "Product businesses planning a website where customers select options or assemble a specification."
@@ -14,9 +16,11 @@ order: "7"
 
 # How to Plan a Product Configurator for Your Website
 
-A product configurator lets a visitor build a particular combination: perhaps a finish, size, material and accessory set. Its visual design can be exciting, but the project becomes dependable when the business rules are clear.
+To plan a product configurator, write out one order your team could fulfil. List the choices that affect what you supply, how much it costs and when it can be ready. Then try changing one choice at a time.
 
 For a Cheltenham maker or specialist retailer, those rules may already live in a spreadsheet or in the owner's knowledge. Before commissioning the interface, collect them in a form that someone else can follow. A website cannot reliably sell combinations that the business has not defined.
+
+[Try changing the lamp finish in LUMA](../../concepts/luma/). In this fictional lighting demo, which settings would you put on a real order?
 
 ## Decide what the completed configuration means
 
@@ -24,11 +28,13 @@ Begin with the final action. Does the visitor receive an indicative specificatio
 
 An enquiry tool might send a set of preferences for your team to review. An ordering tool needs confirmed product identifiers, valid prices, availability and a reliable connection to the system that accepts the order. Make the wording on the button match what actually happens.
 
-The [LUMA lighting concept](../../concepts/luma/) illustrates the presentation layer. Visitors choose a finish and shade shape, adjust the displayed brightness and save a combination in their browser. On larger screens with motion enabled, its 3D scene also reveals the parts through scrolling. It is a fictional demonstration, with no pricing, inventory or ordering system.
+The LUMA lighting concept illustrates the presentation layer. Visitors choose a finish and shade shape, adjust the displayed brightness and save a combination in their browser. On larger screens with motion enabled, its 3D scene also reveals the parts through scrolling. It is a fictional demonstration, with no pricing, inventory or ordering system.
 
 ## Separate saleable options from viewing controls
 
-Not every control creates a different product. Changing the viewing angle is a presentation choice. A brightness slider might demonstrate a feature that every lamp has. A shade option, however, could identify a different item that must be manufactured or stocked.
+Try a Graphite finish with a Dome shade in LUMA. Move the brightness slider from 70% to 40%, then change the shade to Pleat.
+
+Imagine a maker who stocks each shape separately and fits the same dimmer to every lamp. The order would now read **Graphite, Pleat**. The team would need to check stock for that shade. The brightness setting only changes the preview, so it can stay out of the order.
 
 List the choices and classify their effects:
 

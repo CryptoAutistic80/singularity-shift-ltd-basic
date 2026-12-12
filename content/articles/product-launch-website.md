@@ -1,5 +1,8 @@
 ---
 title: "Product Launch Websites: Show the Product and Plan What Comes Next"
+searchTitle: "Product Launch Websites | What to Show Before Launch"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Plan a product launch website around real product information, useful demonstrations and a clear next step. Explore the fictional LUMA lighting concept."
 slug: "product-launch-website"
 audience: "Makers, product designers and businesses preparing to introduce a physical product."

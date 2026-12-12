@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111315">
+  <meta name="theme-color" content="#edf2e9">
   <meta name="description" content="Plan the rules behind a product configurator: valid options, prices, availability, saved choices and a clear handoff into an enquiry or order.">
   <meta property="og:title" content="How to Plan a Product Configurator for Your Website | Singularity Shift">
   <meta property="og:description" content="Plan the rules behind a product configurator: valid options, prices, availability, saved choices and a clear handoff into an enquiry or order.">
@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../../styles.css">
   <link rel="stylesheet" href="../../articles.css">
   <title>How to Plan a Product Configurator for Your Website | Singularity Shift</title>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"How to Plan a Product Configurator for Your Website","description":"Plan the rules behind a product configurator: valid options, prices, availability, saved choices and a clear handoff into an enquiry or order.","mainEntityOfPage":"https://sshift.xyz/articles/product-configurator-planning/","articleSection":"Design ideas & working examples","author":{"@type":"Person","name":"James Walford","url":"https://sshift.xyz/#about"},"publisher":{"@type":"Organization","name":"Singularity Shift Ltd","url":"https://sshift.xyz/"},"inLanguage":"en-GB","image":["https://sshift.xyz/concepts/assets/luma-preview.png"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sshift.xyz/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://sshift.xyz/articles/"},{"@type":"ListItem","position":3,"name":"How to Plan a Product Configurator for Your Website","item":"https://sshift.xyz/articles/product-configurator-planning/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"How to Plan a Product Configurator for Your Website","description":"Plan the rules behind a product configurator: valid options, prices, availability, saved choices and a clear handoff into an enquiry or order.","mainEntityOfPage":"https://sshift.xyz/articles/product-configurator-planning/","articleSection":"Design ideas & working examples","author":{"@type":"Person","name":"James Walford","url":"https://sshift.xyz/#about"},"publisher":{"@type":"Organization","name":"Singularity Shift Ltd","url":"https://sshift.xyz/"},"inLanguage":"en-GB","datePublished":"2026-10-05","dateModified":"2026-12-12","image":["https://sshift.xyz/concepts/assets/luma-preview.png"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sshift.xyz/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://sshift.xyz/articles/"},{"@type":"ListItem","position":3,"name":"How to Plan a Product Configurator for Your Website","item":"https://sshift.xyz/articles/product-configurator-planning/"}]}]}</script>
 </head>
 <body class="article-page article-detail-page">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -56,14 +56,16 @@
       <h1 id="article-title">How to Plan a Product Configurator for Your Website</h1>
       <p class="article-detail-intro__description">Plan the rules behind a product configurator: valid options, prices, availability, saved choices and a clear handoff into an enquiry or order.</p>
       <p class="article-detail-intro__audience">By <a href="../../#about" rel="author"><strong>James Walford</strong></a> · Singularity Shift, Cheltenham</p>
+<p class="article-detail-intro__audience">Published <time datetime="2026-10-05">5 October 2026</time> · Updated <time datetime="2026-12-12">12 December 2026</time></p>
       <p class="article-detail-intro__audience">5 min read · <strong>For:</strong> Product businesses planning a website where customers select options or assemble a specification.</p>
     </div>
   </section>
   <section class="article-detail-body">
     <div class="shell article-detail-grid">
       <article class="article-prose">
-<p>A product configurator lets a visitor build a particular combination: perhaps a finish, size, material and accessory set. Its visual design can be exciting, but the project becomes dependable when the business rules are clear.</p>
+<p>To plan a product configurator, write out one order your team could fulfil. List the choices that affect what you supply, how much it costs and when it can be ready. Then try changing one choice at a time.</p>
 <p>For a Cheltenham maker or specialist retailer, those rules may already live in a spreadsheet or in the owner&#39;s knowledge. Before commissioning the interface, collect them in a form that someone else can follow. A website cannot reliably sell combinations that the business has not defined.</p>
+<p><a href="../../concepts/luma/">Try changing the lamp finish in LUMA</a>. In this fictional lighting demo, which settings would you put on a real order?</p>
 <nav class="article-contents" aria-label="In this guide"><p><strong>In this guide</strong></p><ol><li><a href="#decide-what-the-completed-configuration-means">Decide what the completed configuration means</a></li><li><a href="#separate-saleable-options-from-viewing-controls">Separate saleable options from viewing controls</a></li><li><a href="#define-valid-combinations-and-helpful-explanations">Define valid combinations and helpful explanations</a></li><li><a href="#agree-where-prices-and-availability-come-from">Agree where prices and availability come from</a></li><li><a href="#make-the-handoff-readable">Make the handoff readable</a></li><li><a href="#keep-the-catalogue-understandable-outside-the-tool">Keep the catalogue understandable outside the tool</a></li><li><a href="#start-with-a-representative-slice-of-the-range">Start with a representative slice of the range</a></li></ol></nav>
 <figure class="article-concept" data-concept="luma">
 <a class="article-concept__image" href="../../concepts/luma/" aria-label="Explore LUMA / 01, a working website concept"><img src="../../concepts/assets/luma-preview.png" alt="LUMA lighting concept showing the parts of an interactive 3D lamp separated in an exploded view" width="1425" height="990" loading="lazy"></a>
@@ -76,9 +78,10 @@
 <h2 id="decide-what-the-completed-configuration-means">Decide what the completed configuration means</h2>
 <p>Begin with the final action. Does the visitor receive an indicative specification, request a quotation, reserve stock or place an order? These are different deliverables.</p>
 <p>An enquiry tool might send a set of preferences for your team to review. An ordering tool needs confirmed product identifiers, valid prices, availability and a reliable connection to the system that accepts the order. Make the wording on the button match what actually happens.</p>
-<p>The <a href="../../concepts/luma/">LUMA lighting concept</a> illustrates the presentation layer. Visitors choose a finish and shade shape, adjust the displayed brightness and save a combination in their browser. On larger screens with motion enabled, its 3D scene also reveals the parts through scrolling. It is a fictional demonstration, with no pricing, inventory or ordering system.</p>
+<p>The LUMA lighting concept illustrates the presentation layer. Visitors choose a finish and shade shape, adjust the displayed brightness and save a combination in their browser. On larger screens with motion enabled, its 3D scene also reveals the parts through scrolling. It is a fictional demonstration, with no pricing, inventory or ordering system.</p>
 <h2 id="separate-saleable-options-from-viewing-controls">Separate saleable options from viewing controls</h2>
-<p>Not every control creates a different product. Changing the viewing angle is a presentation choice. A brightness slider might demonstrate a feature that every lamp has. A shade option, however, could identify a different item that must be manufactured or stocked.</p>
+<p>Try a Graphite finish with a Dome shade in LUMA. Move the brightness slider from 70% to 40%, then change the shade to Pleat.</p>
+<p>Imagine a maker who stocks each shape separately and fits the same dimmer to every lamp. The order would now read <strong>Graphite, Pleat</strong>. The team would need to check stock for that shade. The brightness setting only changes the preview, so it can stay out of the order.</p>
 <p>List the choices and classify their effects:</p>
 <ul><li>Does this choice change the product identifier?</li><li>Does it change the price or delivery estimate?</li><li>Does it require another option?</li><li>Does it make an existing choice unavailable?</li><li>Is it simply changing the preview?</li></ul>
 <p>This prevents the visual model from becoming the accidental source of business logic. Your stock or product catalogue should still identify what the visitor is actually requesting.</p>

@@ -1,5 +1,8 @@
 ---
 title: "Website Builder or Web Developer: Which Suits Your Business?"
+searchTitle: "Website Builder or Web Developer? A Business Guide"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Decide whether to use a website builder or hire a web developer in Cheltenham, with practical checks for your time, content, features and future changes."
 slug: "website-builder-vs-web-developer"
 audience: "Business owners weighing a do-it-yourself website against professional website development."

@@ -11,6 +11,8 @@ const decode = (value) => value.replace(/&amp;/g, "&").replace(/&quot;/g, '"').r
 const sources = (await readdir(resolve(root, "content/articles"))).filter((file) => file.endsWith(".md") && file !== "README.md");
 const files = ["index.html", "articles/index.html", "concepts/index.html"];
 const titles = new Set();
+const searchTitles = new Set();
+const guideDates = new Map();
 const descriptions = new Set();
 const articleUrls = [];
 const guideShareImage = origin + "/assets/studio/guides-share.jpg";
@@ -41,6 +43,14 @@ for (const sourceFile of sources) {
   catch { failures.push(`${sourceFile}: no generated page`); continue; }
   assert(html.includes(`<link rel="canonical" href="${canonical}">`), `${file}: canonical mismatch`);
   assert(decode(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1] || "") === meta.title, `${file}: headline does not match source`);
+  const searchTitle = decode(html.match(/<title>([^<]+)<\/title>/)?.[1] || "");
+  assert(searchTitle === (meta.searchTitle || meta.title + " | Singularity Shift"), `${file}: search title does not match source`);
+  assert(!searchTitles.has(searchTitle), `${file}: duplicate search title`);
+  searchTitles.add(searchTitle);
+  for (const tag of ['property="og:title"', 'name="twitter:title"']) {
+    const title = html.match(new RegExp('<meta ' + tag + ' content="([^"]+)"'))?.[1];
+    assert(title && decode(title) === searchTitle, `${file}: inconsistent ${tag}`);
+  }
   assert((html.match(/<h1\b/g) || []).length === 1, `${file}: expected one H1`);
   assert(!/\[[^\]]+\]\((?:https?:|\.\.?\/|\/|#)/.test(html), `${file}: unrendered Markdown link`);
   assert(html.includes('aria-label="In this guide"'), `${file}: missing contents navigation`);
@@ -62,6 +72,8 @@ for (const sourceFile of sources) {
     assert(html.includes(`data-concept="${meta.concept}"`), `${file}: missing working example preview`);
     assert(html.includes(`href="../../${routes[meta.concept]}"`), `${file}: missing matching demo link`);
     assert(socialImage?.startsWith(origin + "/concepts/assets/"), `${file}: missing concept social image`);
+  } else if (meta.project) {
+    assert(socialImage?.startsWith(origin + "/assets/") && socialImage !== guideShareImage, `${file}: missing project photo`);
   } else {
     assert(socialImage === guideShareImage, `${file}: expected guide share image`);
   }
@@ -70,7 +82,19 @@ for (const sourceFile of sources) {
     try { const value = JSON.parse(match[1]); return value["@graph"] || [value]; }
     catch { failures.push(`${file}: invalid structured data`); return []; }
   });
-  assert(schemas.some((item) => item["@type"] === "Article" && item.mainEntityOfPage === canonical), `${file}: missing matching Article schema`);
+  const article = schemas.find((item) => item["@type"] === "Article");
+  assert(article?.mainEntityOfPage === canonical && article?.headline === meta.title, `${file}: article schema mismatch`);
+  assert(article?.datePublished === meta.published && article?.dateModified === meta.updated, `${file}: article schema dates differ from source`);
+  for (const date of [meta.published, meta.updated].filter(Boolean)) {
+    assert(html.includes(`<time datetime="${date}">`), `${file}: missing visible date ${date}`);
+  }
+  if (meta.updated || meta.published) guideDates.set(canonical, meta.updated || meta.published);
+  if (meta.concept || meta.project) {
+    assert(article?.image?.[0] === socialImage && html.includes(`src="../../${socialImage?.slice(origin.length + 1)}"`),
+      `${file}: article image must match the visible example and share image`);
+  } else {
+    assert(!article?.image, `${file}: generic share image is not an article illustration`);
+  }
   assert(schemas.some((item) => item["@type"] === "BreadcrumbList" && item.itemListElement?.length === 3), `${file}: missing breadcrumb schema`);
   try { await stat(resolve(root, "dist", file)); }
   catch { failures.push(`${file}: not included in production build; run npm run build`); }
@@ -194,6 +218,9 @@ const index = await getPage("articles/index.html");
 assert(index.includes('href="../#products"'), "Guide hub is missing its product navigation");
 assert(index.includes('property="og:image" content="' + guideShareImage + '"'), "Guide hub is missing its guide share image");
 const sitemap = await readFile(resolve(root, "sitemap.xml"), "utf8");
+for (const [url, date] of guideDates) {
+  assert(sitemap.includes(`<loc>${url}</loc><lastmod>${date}</lastmod>`), `${url}: sitemap date differs from guide`);
+}
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => decode(match[1]));
 assert(sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'), "Sitemap namespace invalid");
 assert(new Set(sitemapUrls).size === sitemapUrls.length, "Duplicate sitemap entries");

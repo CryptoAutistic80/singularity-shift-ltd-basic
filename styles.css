@@ -1328,3 +1328,63 @@ h1 em {
 .concept-teaser-note { font-size: 11px; color: #adbfb7; margin: 35px 0 0; }
 @media (max-width: 800px) { .concept-teaser-grid { grid-template-columns: 1fr; gap: 34px; } .concept-teaser-caption h3 { font-size: 28px; } .concept-teaser-item > p { max-width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .concept-teaser-image img { transition: none; } .concept-teaser-item:hover img { transform: none; } }
+
+/* Studio, services and editorial pages share the same navigation and palette. */
+.studio-home,
+.article-page {
+  --sage: #edf2e9;
+  --ink: #142f26;
+  --ink-2: #164c39;
+  --studio-text: #3c5549;
+  --paper: #fbfbf6;
+  --paper-2: #e9f0e6;
+  --accent: #bbdfb5;
+  --accent-hover: #d5efcf;
+  --accent-dark: #205843;
+  --line-light: rgb(29 78 55 / 20%);
+  --line-dark: rgb(241 249 235 / 26%);
+  --section-space: clamp(64px, 6.5vw, 105px);
+  --header-height: 78px;
+  color-scheme: light;
+}
+
+:is(.studio-home, .article-page) .site-header {
+  background: var(--sage);
+  border-color: var(--line-light);
+}
+
+:is(.studio-home, .article-page) .nav-shell { min-height: var(--header-height); gap: 0 28px; }
+:is(.studio-home, .article-page) .site-header .brand,
+:is(.studio-home, .article-page) .site-nav a { color: var(--ink); }
+:is(.studio-home, .article-page) .site-header .brand img { width: 40px; height: 40px; }
+:is(.studio-home, .article-page) .site-header .brand small { color: var(--accent-dark); }
+:is(.studio-home, .article-page) .site-nav a::after { background: var(--accent-dark); }
+:is(.studio-home, .article-page) .site-header :focus-visible { outline-color: var(--accent-dark); }
+:is(.studio-home, .article-page) .button { border-radius: 9px; }
+:is(.studio-home, .article-page) .nav-actions .button-accent {
+  background: var(--accent-dark);
+  color: white;
+  gap: 12px;
+}
+:is(.studio-home, .article-page) .nav-actions .button-accent:hover { background: var(--ink); }
+:is(.studio-home, .article-page) .menu-toggle {
+  border-color: var(--line-light);
+  background: transparent;
+  color: var(--ink);
+}
+:is(.studio-home, .article-page) .section-heading { gap: clamp(24px, 5vw, 70px); }
+:is(.studio-home, .article-page) .footer-grid p,
+:is(.studio-home, .article-page) .footer-links a { color: #d1ded6; }
+:is(.studio-home, .article-page) .footer-links a { border-color: #87a497; }
+
+@media (max-width: 980px) {
+  :is(.studio-home, .article-page) .nav-shell { column-gap: 10px; }
+  :is(.studio-home, .article-page) .site-nav { gap: 4px 24px; }
+}
+
+@media (max-width: 680px) {
+  .studio-home, .article-page { --header-height: 68px; }
+  :is(.studio-home, .article-page) .site-header .brand img { width: 33px; height: 33px; }
+  :is(.studio-home, .article-page) .menu-toggle { padding: 10px 14px; font-size: 13px; }
+  :is(.studio-home, .article-page) .nav-actions .button-accent { gap: 6px; font-size: 12px; }
+}

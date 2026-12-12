@@ -1,5 +1,8 @@
 ---
 title: "Websites for Architects and Interior Designers in Cheltenham"
+searchTitle: "Websites for Cheltenham Architects and Interior Designers"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Plan an architecture or interior design website that explains spatial decisions, presents project photography clearly and invites useful enquiries in Cheltenham."
 slug: "architect-interior-designer-websites-cheltenham"
 audience: "Architects, interior designers and small design practices in Cheltenham planning a new portfolio website."

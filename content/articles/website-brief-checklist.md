@@ -1,5 +1,7 @@
 ---
 title: "A Website Brief Checklist for Cheltenham Small Businesses"
+published: "2026-10-05"
+updated: "2026-12-12"
 description: "Prepare a useful website brief for your Cheltenham business, covering customers, services, content, features, budget and the decisions needed before launch."
 slug: "website-brief-checklist"
 audience: "Small business owners preparing to speak with a website designer or developer."
@@ -49,7 +51,7 @@ Name the most useful next step for a visitor. It might be sending an enquiry, bo
 
 Explain what happens after that action. Who receives an enquiry? What information do they need? How will the customer know the request arrived?
 
-If you have several audiences, identify which action belongs to each. A recruitment enquiry and a customer quotation request may need different information even if both eventually reach the same inbox.
+If you have several audiences, give each a task in the brief. For example, a charity might need one visitor to find local support, another to apply as a volunteer and a third to make a donation. Our [guide to charity websites](../charity-websites-cheltenham/) shows how to give each group a clear route.
 
 Avoid treating every feature as equally important. Agree what would make the first version of the website successful in practical terms, such as allowing a prospective customer to select the right service and send a useful brief.
 

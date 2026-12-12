@@ -1,5 +1,8 @@
 ---
 title: "Parallax Website Design: When Scroll Effects Earn Their Place"
+searchTitle: "Parallax Website Design | When to Use Scroll Effects"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Decide whether parallax and scroll effects suit your business website, with practical examples, mobile tradeoffs and a clear way to brief the first scene."
 slug: "parallax-website-design"
 audience: "Business owners and creative teams considering parallax or scroll-driven visual effects for a website."

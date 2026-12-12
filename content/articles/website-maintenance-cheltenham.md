@@ -1,6 +1,9 @@
 ---
 title: "Website Maintenance in Cheltenham: What Should Be Looked After?"
-description: "A practical website maintenance guide for Cheltenham businesses: ownership, backups, updates, enquiry checks and choosing the support your site needs."
+searchTitle: "Website Maintenance in Cheltenham | What to Check"
+published: "2026-10-05"
+updated: "2026-12-12"
+description: "Check backups, software updates, renewals and enquiry forms with this website maintenance checklist for Cheltenham businesses. Decide what to fix first."
 slug: "website-maintenance-cheltenham"
 audience: "Cheltenham business owners taking responsibility for an existing website."
 category: "improve"
@@ -13,7 +16,14 @@ order: "20"
 
 # Website Maintenance in Cheltenham: What Should Be Looked After?
 
-Start a maintenance review by listing the services your website depends on. Include the domain, hosting, site platform and anything that handles enquiries, payments or bookings. That list gives you someone to contact when a renewal is due, a form stops delivering or a backup needs restoring.
+Start with the checks that tell you whether customers can reach you and whether you could get the site back if something went wrong.
+
+- **Enquiries.** Send a clearly labelled test message from your phone. Check it reaches the person who handles enquiries.
+- **Backups.** Find the latest copy and ask when someone last tested restoring it.
+- **Updates.** Check which platform or plugin updates are due and who will test the site afterwards.
+- **Renewals.** Check the domain and hosting renewal dates and who gets the reminders.
+
+If a check fails, note what happened and when. I can use that record to help you [plan repairs or improvements to your website](../../services/web-design-cheltenham/#website-options).
 
 ## First, establish who owns the essentials
 

@@ -1,5 +1,8 @@
 ---
 title: "Charity Websites in Cheltenham: Clear Routes for Supporters, Volunteers and People Seeking Help"
+searchTitle: "Charity Websites in Cheltenham | Help, Donations and Volunteering"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "A practical guide to charity websites in Cheltenham, with distinct routes for getting support, volunteering and donating, plus realistic content upkeep."
 slug: "charity-websites-cheltenham"
 audience: "Charities, community groups and voluntary organisations operating in Cheltenham."

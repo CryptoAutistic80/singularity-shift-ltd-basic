@@ -1,5 +1,7 @@
 ---
 title: "Adding Online Booking to a Cheltenham Business Website"
+published: "2026-10-05"
+updated: "2026-12-12"
 description: "Plan online booking for your Cheltenham business: availability, deposits, cancellations and staff workflows, with a practical checklist before you build."
 slug: "website-booking-system"
 audience: "Cheltenham businesses considering appointments, classes or reservations on their website."
@@ -34,7 +36,7 @@ Answer the operational questions before choosing a tool:
 - Who can change availability, prices and cancellation settings?
 - What confirms the reservation to the customer?
 
-A calendar can look convincing while representing the wrong availability rules. These details are easier to resolve in a short written example than after the website has been designed around an unsuitable tool.
+Imagine a salon where one stylist has 30 minutes free and a colour appointment takes two hours. What should a client see if they choose that stylist first? The [salon website guide](../salon-websites-cheltenham/) looks at how to help clients choose a treatment and book the right slot.
 
 ## Choose between a request and a confirmed reservation
 

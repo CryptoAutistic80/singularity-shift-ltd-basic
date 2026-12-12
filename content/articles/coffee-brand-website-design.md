@@ -1,5 +1,8 @@
 ---
 title: "Coffee Brand Website Design: From First Impression to Favourite Blend"
+searchTitle: "Coffee Brand Website Design | Helping Buyers Pick a Blend"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Plan a coffee brand website with clear product descriptions, useful flavour discovery and a distinctive identity. Explore the fictional DAYBREAK demo."
 slug: "coffee-brand-website-design"
 audience: "Independent coffee brands, roasters and café owners planning a product-focused website."

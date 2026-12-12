@@ -1,5 +1,7 @@
 ---
 title: "Planning an Ecommerce Website for a Cheltenham Business"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Plan an online shop around products, stock, delivery and local collection. A practical ecommerce website guide for independent Cheltenham businesses."
 slug: "ecommerce-website-planning"
 audience: "Cheltenham retailers and independent businesses planning to sell products online."

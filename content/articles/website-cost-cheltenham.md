@@ -1,5 +1,7 @@
 ---
 title: "What Affects the Cost of a Website in Cheltenham?"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Understand website costs in Cheltenham by comparing content, design, features and ongoing responsibilities before asking for a quote that fits your scope."
 slug: "website-cost-cheltenham"
 audience: "Small businesses in Cheltenham planning a website budget and comparing quotations."

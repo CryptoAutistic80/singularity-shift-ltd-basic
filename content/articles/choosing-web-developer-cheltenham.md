@@ -1,5 +1,8 @@
 ---
 title: "How to Choose a Web Developer in Cheltenham"
+published: "2026-10-05"
+updated: "2026-12-12"
+project: "heli"
 description: "Choosing a web developer in Cheltenham? Compare proposals, working styles, ownership and support with a practical checklist for your business website."
 slug: "choosing-web-developer-cheltenham"
 audience: "Cheltenham business owners comparing freelance developers and website studios."

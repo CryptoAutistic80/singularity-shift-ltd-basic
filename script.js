@@ -33,9 +33,17 @@
   menuToggle?.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
     setMenuOpen(!isOpen);
+    // The navigation precedes the toggle in document order.
+    if (!isOpen) siteNav?.querySelector("a")?.focus({ preventScroll: true });
   });
 
-  siteNav?.querySelectorAll("a").forEach((link) => {
+  document.addEventListener("focusin", (event) => {
+    if (header?.classList.contains("menu-open") && !header.contains(event.target)) {
+      setMenuOpen(false);
+    }
+  });
+
+  header?.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => setMenuOpen(false));
   });
 

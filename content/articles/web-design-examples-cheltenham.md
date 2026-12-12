@@ -1,5 +1,8 @@
 ---
 title: "Three Fictional Website Design Examples for Cheltenham Businesses"
+searchTitle: "Three Interactive Web Design Examples | Cheltenham Studio"
+published: "2026-10-05"
+updated: "2026-12-09"
 description: "Explore three working, fictional design concepts and try the features for yourself. See how to choose a visual direction and useful interactions for your business."
 slug: "web-design-examples-cheltenham"
 audience: "Cheltenham business owners comparing website design ideas before commissioning a project."

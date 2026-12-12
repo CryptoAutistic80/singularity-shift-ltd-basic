@@ -1,5 +1,9 @@
 ---
 title: "Website Redesign in Cheltenham: What to Keep, Fix or Rebuild"
+searchTitle: "Website Redesign in Cheltenham | What to Keep or Rebuild"
+published: "2026-10-05"
+updated: "2026-12-12"
+project: "dealership"
 description: "Planning a website redesign in Cheltenham? Identify the pages, customer journeys and existing assets worth keeping before deciding how much to rebuild."
 slug: "website-redesign-cheltenham"
 audience: "Cheltenham business owners deciding whether to improve or replace an existing website."
@@ -24,8 +28,6 @@ A redesign changes the presentation and often the content structure while retain
 A rebuild becomes more relevant when the current system makes necessary changes difficult, lacks required capabilities or cannot be maintained sensibly. Ask the developer to explain that assessment in terms you can verify. A preference for a different tool is not, by itself, a complete business case.
 
 The [website cost guide](../website-cost-cheltenham/) can help you compare the work involved in each option.
-
-Open [UK Car & Van Sales](https://ukcarandvansales.co.uk/), the Winchcombe dealership featured in our [Selected Work](../../#work). Starting from a vehicle listing, count how many taps it takes to find the number for a viewing. Try the same test for the main enquiry on your own site.
 
 ## Describe the problem in observable terms
 

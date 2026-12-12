@@ -1,5 +1,7 @@
 ---
 title: "Keeping an Interactive Website Fast and Comfortable"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Plan performance for an interactive website, from loading 3D scenes to motion alternatives, responsive controls and practical checks on real devices."
 slug: "interactive-website-performance"
 audience: "Business owners commissioning animation, product configurators or other ambitious interactive website features."

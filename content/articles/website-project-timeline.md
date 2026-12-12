@@ -1,5 +1,8 @@
 ---
 title: "Planning a Website Project Timeline: What Needs to Happen Before Launch"
+searchTitle: "Website Project Timeline | What to Do Before Launch"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Plan a website launch for your Cheltenham business around content, decisions, development and checks, with a practical sequence and clear dependencies."
 slug: "website-project-timeline"
 audience: "Business owners planning a new website around an opening, campaign or other deadline."

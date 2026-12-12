@@ -1,5 +1,7 @@
 ---
 title: "How to Test an AI Agent on Customer Enquiries"
+published: "2026-08-21"
+updated: "2026-12-05"
 description: "Walk through a small business enquiry from the first email to a checked draft. Decide what an AI agent can look up and which decisions stay with your team."
 slug: "ai-agents-cheltenham-businesses"
 audience: "Small businesses considering a pilot for staff who handle customer enquiries."

@@ -1,5 +1,7 @@
 ---
 title: "Interactive Product Websites: When Is 3D Worth It?"
+published: "2026-10-05"
+updated: "2026-12-12"
 description: "Would a 3D product experience help your customers? Compare interactive models, photography and simpler alternatives before commissioning your website."
 slug: "interactive-product-websites"
 audience: "Product businesses considering a more expressive website or an interactive product presentation."
@@ -18,6 +20,8 @@ Start with the question someone asks before buying. If they need to look under a
 
 Ask a customer to try the simplest view you can make. What can they tell from the image, and what do they still want to see? That gives you a brief for a 3D model if one is worth making.
 
+[Compare the two shades on the LUMA lamp](../../concepts/luma/), a working example for a fictional lighting brand.
+
 ## Start with the question the product creates
 
 Write down the things customers struggle to judge online. A sculptural lamp might raise questions about its profile, the relationship between its base and shade, or how different colours change its character. A patterned fabric might need detailed photography that shows weave and texture. A food product may need convincing pictures and clear ingredient information.
@@ -34,7 +38,9 @@ If the proposed interaction does not help with one of these tasks, consider whet
 
 ## What the LUMA concept demonstrates
 
-[Explore the LUMA lighting concept](../../concepts/luma/) as an example of an interactive product presentation. It is a fictional brand and a working demonstration, rather than a commissioned shop or an available lighting range.
+In the fictional LUMA demo, leave the finish on Iris and switch the shade from Dome to Pleat. Keep the brightness the same so you can compare the outline and the way light falls across each surface.
+
+Imagine choosing a lamp for a bedside table with a shelf above it. The model helps you judge which shape you prefer. To check whether it will fit under the shelf, you still need the lamp’s overall height. In a shop, put that measurement beside the shape selector and update it if the choice changes the height.
 
 You can rotate the lamp, choose a finish, switch its shade shape and adjust the displayed brightness. On a sufficiently large screen with motion enabled, scrolling turns the object and separates its components before bringing them together again. The sequence makes the relationship between the parts visible.
 

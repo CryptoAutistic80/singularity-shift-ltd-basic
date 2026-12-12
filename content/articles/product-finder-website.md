@@ -1,5 +1,7 @@
 ---
 title: "Planning a Product Finder That Helps Customers Choose"
+published: "2026-10-05"
+updated: "2026-12-12"
 description: "Plan a useful website product finder: choose the right questions, explain recommendations and keep the catalogue rules manageable as your range changes."
 slug: "product-finder-website"
 audience: "Retailers and product businesses whose customers need help choosing between similar options."
@@ -58,7 +60,9 @@ For example, a hypothetical result could say that a compact model suits the visi
 
 Make it easy to review the answers and change one. Do not make customers restart the entire process to compare a nearby option. A short result summary can also be useful when someone contacts the business for more advice.
 
-Keep the normal product pages and catalogue available. A finder is an additional route through the range; some returning customers already know what they need.
+Keep the normal product pages and catalogue available. Some returning customers already know what they need.
+
+If you’re [launching a product with several variants](../product-launch-website/), check where each recommendation leads. Someone who chose a compact model should land on that model’s details with its release date and a clear way to order or register interest.
 
 ## Make the questions comfortable to use
 

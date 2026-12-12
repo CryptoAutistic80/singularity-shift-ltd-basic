@@ -1,5 +1,8 @@
 ---
 title: "Website Photography and Art Direction: Plan the Images Before the Shoot"
+searchTitle: "Website Photography and Art Direction | Shot List Guide"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Prepare a website photography brief with useful shot choices, mobile crops, space for text and clear image roles, using an architectural concept as an example."
 slug: "website-photography-art-direction"
 audience: "Business owners and creative teams preparing photography for a new website or redesign."

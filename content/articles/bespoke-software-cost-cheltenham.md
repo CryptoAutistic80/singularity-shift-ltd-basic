@@ -1,5 +1,7 @@
 ---
 title: "What Affects the Cost of Bespoke Software in Cheltenham?"
+published: "2026-08-21"
+updated: "2026-12-05"
 description: "What actually affects the cost of bespoke software development, and how to start a project with a sensible scope."
 slug: "bespoke-software-cost-cheltenham"
 audience: "People researching a bespoke software project, integration, web application or technical rescue."

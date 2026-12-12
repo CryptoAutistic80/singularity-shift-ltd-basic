@@ -88,6 +88,36 @@ const conceptPresentation = {
   luma: { path: "concepts/luma/", name: "LUMA / 01", image: "luma-preview.png", alt: "LUMA lighting concept showing the parts of an interactive 3D lamp separated in an exploded view", description: "On desktop, scroll to take the lamp apart. Try its finishes, shade shapes and lighting controls on desktop or mobile." },
 };
 
+const projectPresentation = {
+  dealership: {
+    title: "UK Car & Van Sales",
+    image: "assets/studio/dealer.webp?v=26112d9bdc",
+    alt: "Silver Volkswagen Tiguan against the Cotswold hills",
+    width: 1200, height: 630,
+    description: "On this Winchcombe dealer’s site, start at a vehicle listing and count the taps it takes to call about a viewing. Try the same test for the main enquiry on your own site.",
+    href: "https://ukcarandvansales.co.uk/",
+    link: "Try the dealership website",
+  },
+  heli: {
+    title: "Heli Bevan’s shop",
+    image: "assets/studio/heli.jpg",
+    alt: "Printed tote bags featuring Heli Bevan’s artwork",
+    width: 1200, height: 630,
+    description: "We built the storefront for Heli’s artwork. Pick a design, find an item and follow it as far as the checkout. Fourthwall handles payment and fulfilment. Ask prospective developers where their work ends and the shop platform takes over.",
+    href: "https://www.helibevan.shop/",
+    link: "Explore the storefront",
+  },
+  plyapp: {
+    title: "The Plyapp marketplace",
+    image: "assets/plyapp-site-preview.jpg",
+    alt: "Plyapp’s homepage showing a landscaping booking example",
+    width: 1270, height: 714,
+    description: "A website can describe a landscaping service. Taking a booking also means recording a choice and keeping the customer informed. Through Inferenco, we’re part of the Plyapp team and have worked on the interface, API, database and customer emails.",
+    href: "https://plyapp.io/",
+    link: "Explore Plyapp",
+  },
+};
+
 const servicePresentation = {
   websites: {
     path: "services/web-design-cheltenham/",
@@ -113,12 +143,17 @@ function sitemapUrls(articles, apps) {
   ];
 }
 
-function renderSitemap(urls) {
+function renderSitemap(urls, articles) {
+  const dates = new Map(articles.map((article) => [article.canonicalUrl, article.updated || article.published]));
 
   return [
     "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
     "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">",
-    ...urls.map((url) => "  <url><loc>" + url + "</loc></url>"),
+    ...urls.map((url) => {
+      const date = dates.get(url);
+      const lastmod = date ? "<lastmod>" + date + "</lastmod>" : "";
+      return "  <url><loc>" + url + "</loc>" + lastmod + "</url>";
+    }),
     "</urlset>",
     "",
   ].join(String.fromCharCode(10));
@@ -176,8 +211,8 @@ function safeJson(value) {
   return JSON.stringify(value).replace(/</g, "\\u003c");
 }
 
-function pageHead({ title, description, canonicalUrl, stylesHref, schema, ogType = "article", image = "https://sshift.xyz/assets/studio/guides-share.jpg", imageAlt = "Singularity Shift website and software guides" }) {
-  const pageTitle = title + " | Singularity Shift";
+function pageHead({ title, searchTitle, description, canonicalUrl, stylesHref, schema, ogType = "article", image = "https://sshift.xyz/assets/studio/guides-share.jpg", imageAlt = "Singularity Shift website and software guides" }) {
+  const pageTitle = searchTitle || title + " | Singularity Shift";
   const escapedTitle = escapeHtml(pageTitle);
   const escapedDescription = escapeHtml(description);
 
@@ -187,7 +222,7 @@ function pageHead({ title, description, canonicalUrl, stylesHref, schema, ogType
     "<head>",
     '  <meta charset="UTF-8">',
     '  <meta name="viewport" content="width=device-width, initial-scale=1">',
-    '  <meta name="theme-color" content="#111315">',
+    '  <meta name="theme-color" content="#edf2e9">',
     '  <meta name="description" content="' + escapedDescription + '">',
     '  <meta property="og:title" content="' + escapedTitle + '">',
     '  <meta property="og:description" content="' + escapedDescription + '">',
@@ -282,7 +317,9 @@ function articleSchema(article) {
         author: { "@type": "Person", name: "James Walford", url: "https://sshift.xyz/#about" },
         publisher: { "@type": "Organization", name: "Singularity Shift Ltd", url: "https://sshift.xyz/" },
         inLanguage: "en-GB",
-        ...(article.concept ? { image: ["https://sshift.xyz/concepts/assets/" + conceptPresentation[article.concept].image] } : {}),
+        datePublished: article.published,
+        dateModified: article.updated,
+        ...(article.image ? { image: [article.image] } : {}),
       },
       {
         "@type": "BreadcrumbList",
@@ -322,9 +359,10 @@ function renderIndex(articles) {
     siteHeader({ assetPrefix: "../", rootHref: "../", articlesHref: "./", articleIndex: true }),
     '<main id="main-content" class="article-main">',
     '<section class="article-index-hero" aria-labelledby="articles-title"><div class="shell article-index-hero__copy">',
-    '<p class="eyebrow">For Cheltenham businesses</p>',
+    '<div><p class="eyebrow eyebrow-dark">For Cheltenham businesses</p>',
     '<h1 id="articles-title">Website and software guides</h1>',
-    '<p class="article-lede">Planning a website, improving an existing one or choosing software for your business? Start with the question you want to answer.</p>',
+    '<p class="article-lede">Plan a website, improve one you already have or work out what software your business needs.</p>',
+    '<p class="article-project-links">Looking for help with a project? Explore our <a href="../services/web-design-cheltenham/">web design and development in Cheltenham</a> or <a href="../services/custom-software-cheltenham/">custom software services</a>.</p></div>',
     '<nav class="article-start-links" aria-label="Common website questions">',
     '  <a href="./website-cost-cheltenham/">What affects the cost of a website?</a>',
     '  <a href="./website-brief-checklist/">What should I put in a website brief?</a>',
@@ -333,8 +371,7 @@ function renderIndex(articles) {
     '</nav>',
     '</div></section>',
     '<section class="article-index-section" aria-labelledby="reading-title"><div class="shell">',
-    '<div class="article-index-heading"><h2 id="reading-title">Browse by topic</h2>',
-    '<p>For help with a project, see our <a href="../services/web-design-cheltenham/">website design services</a> or <a href="../services/custom-software-cheltenham/">custom software and integrations</a>.</p></div>',
+    '<div class="article-index-heading"><h2 id="reading-title">Browse by topic</h2></div>',
     '<nav class="article-topics" aria-label="Guide topics">' + groups.map((group) => '<a href="#' + group.id + '">' + escapeHtml(group.title) + ' <span>' + group.articles.length + '</span></a>').join("") + '</nav>',
     groups.map((group) => [
       '<section class="article-category" aria-labelledby="' + group.id + '">',
@@ -365,6 +402,29 @@ function relatedMarkup(article, articles) {
     .join("\n");
 }
 
+function renderProject(project) {
+  if (!project) return "";
+  return [
+    '<figure class="article-concept">',
+    '<img src="../../' + project.image + '" alt="' + escapeHtml(project.alt) + '" width="' + project.width + '" height="' + project.height + '" loading="lazy">',
+    '<figcaption><p class="article-concept__eyebrow">From our work</p>',
+    '<p class="article-concept__title">' + escapeHtml(project.title) + '</p>',
+    '<p>' + escapeHtml(project.description) + '</p>',
+    '<a href="' + project.href + '">' + escapeHtml(project.link) + ' <span aria-hidden="true">↗</span></a>',
+    '</figcaption></figure>',
+  ].join("\n");
+}
+
+const dateFormat = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" });
+
+function renderDates(article) {
+  const time = (date) => '<time datetime="' + date + '">' + dateFormat.format(new Date(date)) + '</time>';
+  const dates = [];
+  if (article.published) dates.push("Published " + time(article.published));
+  if (article.updated && article.updated !== article.published) dates.push("Updated " + time(article.updated));
+  return dates.length ? '<p class="article-detail-intro__audience">' + dates.join(" · ") + '</p>' : "";
+}
+
 function renderArticleBody(article) {
   const bookmarks = previousGuideBookmarks[article.slug] ?? {};
   const anchorsAt = (section) => (bookmarks[section] ?? [])
@@ -384,7 +444,7 @@ function renderArticleBody(article) {
     '<div class="article-concept__links"><a href="../../' + concept.path + '">Explore the working example <span aria-hidden="true">→</span></a></div>',
     '</figcaption></figure>',
   ].join("\n") : "";
-  const guideNavigation = [renderContents(article), preview].filter(Boolean).join("\n");
+  const guideNavigation = [renderContents(article), preview, renderProject(projectPresentation[article.project])].filter(Boolean).join("\n");
   const firstSection = body.indexOf("<h2 ");
   return firstSection === -1 ? body + "\n" + guideNavigation :
     body.slice(0, firstSection) + guideNavigation + "\n" + body.slice(firstSection);
@@ -393,15 +453,16 @@ function renderArticleBody(article) {
 function renderArticle(article, articles) {
   const presentation = article.presentation;
   const service = servicePresentation[presentation.service];
-  const concept = conceptPresentation[article.concept];
   return [
     pageHead({
       title: article.title,
+      searchTitle: article.searchTitle,
       description: article.description,
       canonicalUrl: article.canonicalUrl,
       stylesHref: "../../",
       schema: articleSchema(article),
-      ...(concept ? { image: "https://sshift.xyz/concepts/assets/" + concept.image, imageAlt: concept.alt } : {}),
+      image: article.image,
+      imageAlt: article.imageAlt,
     }),
     '<body class="article-page article-detail-page">',
     siteHeader({
@@ -418,6 +479,7 @@ function renderArticle(article, articles) {
     '      <h1 id="article-title">' + escapeHtml(article.title) + "</h1>",
     '      <p class="article-detail-intro__description">' + escapeHtml(article.description) + "</p>",
     '      <p class="article-detail-intro__audience">By <a href="../../#about" rel="author"><strong>James Walford</strong></a> · Singularity Shift, Cheltenham</p>',
+    renderDates(article),
     '      <p class="article-detail-intro__audience">' + article.readMinutes + ' min read · <strong>For:</strong> ' + escapeHtml(article.audience) + '</p>',
     "    </div>",
     "  </section>",
@@ -454,10 +516,23 @@ async function loadArticle(filename) {
   };
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(meta.slug) || filename !== meta.slug + ".md") throw new Error("Invalid slug in " + filename);
   if (!categories[presentation.category] || !servicePresentation[presentation.service] || !presentation.topic || !presentation.label || !Number.isFinite(presentation.order)) throw new Error("Invalid presentation metadata in " + filename);
-  if (meta.concept && !conceptPresentation[meta.concept]) throw new Error("Unknown concept in " + filename);
+  if (meta.concept && meta.project) throw new Error("Choose a project or a concept in " + filename);
+  if (meta.concept && !Object.hasOwn(conceptPresentation, meta.concept)) throw new Error("Unknown concept in " + filename);
+  if (meta.project && !Object.hasOwn(projectPresentation, meta.project)) throw new Error("Unknown project in " + filename);
+  const concept = conceptPresentation[meta.concept];
+  const project = projectPresentation[meta.project];
+  const imagePath = concept ? "concepts/assets/" + concept.image : project?.image;
+  for (const date of [meta.published, meta.updated].filter(Boolean)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+      throw new Error("Invalid guide date in " + filename);
+    }
+  }
+  if (meta.updated && (!meta.published || meta.updated < meta.published)) throw new Error("Check publication and update dates in " + filename);
   if (markdownHeadings(body).length < 2) throw new Error("Article needs a useful section structure: " + filename);
   return {
     ...meta, body, presentation,
+    image: imagePath ? APP_ORIGIN + "/" + imagePath : undefined,
+    imageAlt: (concept || project)?.alt,
     readMinutes: Math.max(1, Math.ceil(body.split(/\s+/).length / 220)),
     canonicalUrl: "https://sshift.xyz/articles/" + meta.slug + "/",
   };
@@ -481,7 +556,7 @@ async function generate() {
   const appPages = await generateApps();
   const urls = sitemapUrls(articles, appPages);
   await writeFile(resolve(outputDir, "index.html"), renderIndex(articles), "utf8");
-  await writeFile(sitemapPath, renderSitemap(urls), "utf8");
+  await writeFile(sitemapPath, renderSitemap(urls, articles), "utf8");
   await writeFile(textSitemapPath, renderTextSitemap(urls), "utf8");
   await writeFile(robotsPath, renderRobots(), "utf8");
 

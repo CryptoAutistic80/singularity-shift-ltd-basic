@@ -1,5 +1,7 @@
 ---
 title: "How to Select Portfolio Work and Credit Your Role"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Build a creative portfolio website in Cheltenham that gives projects context, handles images well and helps prospective clients understand how to hire you."
 slug: "creative-portfolio-websites-cheltenham"
 audience: "Designers, photographers, artists and other independent creative professionals in Cheltenham."

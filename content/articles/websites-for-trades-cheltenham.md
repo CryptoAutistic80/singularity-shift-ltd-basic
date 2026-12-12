@@ -1,5 +1,8 @@
 ---
 title: "Websites for Trades in Cheltenham: Turn Enquiries into Useful Quote Requests"
+searchTitle: "Websites for Trades in Cheltenham | Better Quote Requests"
+published: "2026-10-05"
+updated: "2026-12-05"
 description: "Planning a trades website in Cheltenham? Help customers understand your services, check your working area and send the details you need to quote."
 slug: "websites-for-trades-cheltenham"
 audience: "Tradespeople and small trade businesses serving Cheltenham and nearby areas."
